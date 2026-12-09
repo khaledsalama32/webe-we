@@ -5,98 +5,115 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>صالون نموذج - فنّ يليق بكِ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;600;700&family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#2a0f1f; --berry:#8c1c4b; --berry2:#b8386b; --clay:#d98b7a;
-  --cream:#faf3ea; --paper:#fffaf5; --champ:#d9b77a; --blush:#f6dcd8; --sage:#8fa58a;
+  --night:#0b0820; --night2:#150d33; --plum:#2a0f3f; --violet:#5b3a94;
+  --gold:#e9c77b; --gold2:#f5dfa6; --rose:#e8738f; --lilac:#b59cf0;
+  --text:#f3eaff; --muted:#b9a8d6; --line:rgba(233,199,123,.22);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.9 Almarai,Tahoma,sans-serif;overflow-x:hidden}
-h1,h2,h3{font-family:"Reem Kufi",serif;font-weight:700;margin:0;line-height:1.2}
+body{
+  margin:0;color:var(--text);font:400 17px/1.9 Tajawal,Tahoma,sans-serif;overflow-x:hidden;
+  background:
+    radial-gradient(1200px 700px at 85% -10%, rgba(91,58,148,.45), transparent 60%),
+    radial-gradient(900px 600px at -10% 40%, rgba(232,115,143,.18), transparent 60%),
+    radial-gradient(1000px 800px at 50% 110%, rgba(42,15,63,.9), transparent 70%),
+    linear-gradient(180deg,var(--night),var(--night2) 50%,var(--night));
+  background-attachment:fixed;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.6;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 18%, var(--gold2) 50%, transparent 51%),
+    radial-gradient(1px 1px at 78% 12%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 33% 62%, var(--gold2) 50%, transparent 51%),
+    radial-gradient(1px 1px at 61% 40%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 90% 70%, var(--gold2) 50%, transparent 51%),
+    radial-gradient(1px 1px at 22% 88%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 48% 8%, #fff 50%, transparent 51%);
+  background-size:520px 520px;
+}
+main,section,footer,header,.demo{position:relative;z-index:1}
+h1,h2,h3{font-family:Amiri,serif;font-weight:700;margin:0;line-height:1.25;color:var(--text)}
 p{margin:0}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1200px;margin-inline:auto;padding-inline:26px}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:14px;color:var(--berry);letter-spacing:.2px}
-.eyebrow::before{content:"";width:34px;height:2px;background:var(--champ)}
-.demo{background:var(--champ);color:var(--ink);text-align:center;font-weight:800;font-size:14px;padding:8px 12px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:14px;color:var(--gold)}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.demo{background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));color:var(--night);text-align:center;font-weight:800;font-size:14px;padding:8px 12px}
 
-header{position:sticky;top:0;z-index:40;background:rgba(255,250,245,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(42,15,31,.08)}
+header{position:sticky;top:0;z-index:40;background:rgba(11,8,32,.7);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:78px;gap:20px}
-.logo{display:flex;align-items:center;gap:12px;font:700 25px "Reem Kufi",serif;color:var(--berry)}
+.logo{display:flex;align-items:center;gap:12px;font:700 26px Amiri,serif;color:var(--gold2)}
 .logo svg{width:42px;height:42px}
-nav{display:flex;gap:28px;font-weight:700;font-size:15px}
-nav a{position:relative;padding:4px 0}
-nav a::after{content:"";position:absolute;bottom:-4px;right:0;width:0;height:2px;background:var(--champ);transition:width .3s}
+nav{display:flex;gap:28px;font-weight:700;font-size:15px;color:var(--muted)}
+nav a{position:relative;padding:4px 0;transition:color .3s}
+nav a::after{content:"";position:absolute;bottom:-4px;right:0;width:0;height:1px;background:var(--gold);transition:width .3s}
+nav a:hover{color:var(--gold2)}
 nav a:hover::after{width:100%}
-.cta{background:var(--berry);color:#fff;padding:13px 26px;border-radius:14px;font-weight:800;transition:background .25s,transform .25s}
-.cta:hover{background:var(--ink);transform:translateY(-2px)}
+.cta{background:linear-gradient(135deg,var(--gold),#c99a4a);color:var(--night);padding:13px 26px;border-radius:999px;font-weight:800;box-shadow:0 14px 30px -14px rgba(233,199,123,.8);transition:transform .25s}
+.cta:hover{transform:translateY(-2px)}
 
-.hero{position:relative;padding:70px 0 90px;overflow:hidden}
+.hero{padding:70px 0 90px}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
-.hero h1{font-size:clamp(54px,8vw,104px);margin-top:22px;color:var(--ink)}
-.hero h1 span{color:var(--berry);position:relative;display:inline-block}
-.hero h1 span::after{content:"";position:absolute;inset:auto 0 .12em 0;height:.22em;background:var(--champ);opacity:.55;z-index:-1;border-radius:4px}
-.hero .lead{margin-top:24px;font-size:20px;max-width:30em;color:#5e4252}
+.hero h1{font-size:clamp(56px,8vw,108px);margin-top:22px;color:var(--text)}
+.hero h1 span{background:linear-gradient(120deg,var(--gold2),var(--gold) 40%,var(--rose));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{margin-top:24px;font-size:20px;max-width:30em;color:var(--muted)}
 .actions{margin-top:38px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 34px;border-radius:14px;font-weight:800;font-size:17px;transition:transform .25s,box-shadow .25s}
-.btn.main{background:var(--berry);color:#fff;box-shadow:0 18px 34px -18px rgba(140,28,75,.8)}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 34px;border-radius:999px;font-weight:800;font-size:17px;transition:transform .25s,box-shadow .25s}
+.btn.main{background:linear-gradient(135deg,var(--rose),#c2456b);color:#fff;box-shadow:0 18px 40px -16px rgba(232,115,143,.9)}
 .btn.main:hover{transform:translateY(-3px)}
-.btn.line{color:var(--ink);border-bottom:2px solid var(--champ);padding-inline:6px;border-radius:0}
-.trust{display:flex;gap:26px;margin-top:46px;flex-wrap:wrap}
-.trust div{font-weight:800;font-size:15px}
-.trust b{display:block;font:700 34px "Reem Kufi",serif;color:var(--berry)}
+.btn.line{color:var(--gold2);border:1px solid var(--line);padding:16px 30px}
+.trust{display:flex;gap:30px;margin-top:46px;flex-wrap:wrap}
+.trust div{font-weight:700;font-size:15px;color:var(--muted)}
+.trust b{display:block;font:700 36px Amiri,serif;color:var(--gold2)}
 
 .art{position:relative;justify-self:center;width:min(100%,500px);aspect-ratio:4/5}
-.arch{position:absolute;inset:0;border-radius:260px 260px 28px 28px;overflow:hidden;background:var(--blush);box-shadow:0 50px 90px -50px rgba(42,15,31,.7)}
+.arch{position:absolute;inset:0;border-radius:260px 260px 28px 28px;overflow:hidden;border:1px solid var(--line);box-shadow:0 50px 100px -40px rgba(91,58,148,.9),0 0 80px -20px rgba(232,115,143,.35)}
 .arch svg{width:100%;height:100%;display:block}
 .badge{position:absolute;left:-40px;bottom:50px;width:170px;height:170px;animation:spin 22s linear infinite}
-.badge text{font:700 15px "Reem Kufi",serif;fill:var(--ink);letter-spacing:2px}
-.badge .core{position:absolute}
+.badge text{font:700 15px Amiri,serif;fill:var(--night);letter-spacing:2px}
 @keyframes spin{to{transform:rotate(360deg)}}
-.floaty{position:absolute;top:44px;right:-26px;background:var(--ink);color:#fff;border-radius:18px;padding:16px 22px;box-shadow:0 26px 40px -22px rgba(42,15,31,.8);font-weight:800;font-size:14px}
-.floaty b{display:block;font:700 30px "Reem Kufi",serif;color:var(--champ)}
+.floaty{position:absolute;top:44px;right:-26px;background:rgba(21,13,51,.85);border:1px solid var(--line);color:var(--muted);border-radius:18px;padding:16px 22px;backdrop-filter:blur(10px);font-weight:700;font-size:14px}
+.floaty b{display:block;font:700 30px Amiri,serif;color:var(--gold2)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-.ticker{background:var(--berry);color:#fff;overflow:hidden;white-space:nowrap;padding:20px 0;transform:rotate(-1.2deg);margin:20px -40px 0}
-.ticker .track{display:inline-flex;gap:50px;font:700 26px "Reem Kufi",serif;animation:slide 30s linear infinite}
+.ticker{background:linear-gradient(90deg,var(--plum),var(--violet),var(--plum));color:var(--gold2);overflow:hidden;white-space:nowrap;padding:20px 0;transform:rotate(-1.2deg);margin:20px -40px 0;border-block:1px solid var(--line)}
+.ticker .track{display:inline-flex;gap:50px;font:700 26px Amiri,serif;animation:slide 30s linear infinite}
 .ticker .track span{display:inline-flex;align-items:center;gap:50px}
-.ticker .track span::after{content:"✦";color:var(--champ);font-size:18px}
+.ticker .track span::after{content:"✦";color:var(--rose);font-size:18px}
 @keyframes slide{from{transform:translateX(0)}to{transform:translateX(50%)}}
 
 section{padding:110px 0;position:relative}
-h2{font-size:clamp(40px,5vw,62px);margin-top:18px;color:var(--ink)}
-.sub{margin-top:16px;color:#6a4f5e;max-width:34em;font-size:18px}
+h2{font-size:clamp(42px,5vw,66px);margin-top:18px}
+.sub{margin-top:16px;color:var(--muted);max-width:34em;font-size:18px}
 
-.about{background:var(--cream)}
 .about .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}
-.quote{font:700 clamp(30px,3.6vw,46px) "Reem Kufi",serif;color:var(--ink);line-height:1.5;border-inline-start:6px solid var(--champ);padding-inline-start:30px}
-.quote em{font-style:normal;color:var(--berry)}
+.quote{font:700 clamp(30px,3.6vw,46px) Amiri,serif;color:var(--text);line-height:1.55;border-inline-start:2px solid var(--gold);padding-inline-start:30px}
+.quote em{font-style:normal;color:var(--rose)}
 .values{display:grid;gap:16px;margin-top:10px}
-.value{display:grid;grid-template-columns:70px 1fr;gap:18px;align-items:start;background:var(--paper);border-radius:22px;padding:24px 26px;box-shadow:0 20px 40px -34px rgba(42,15,31,.6)}
-.value .n{font:700 40px "Reem Kufi",serif;color:var(--clay)}
-.value h3{font-size:22px;color:var(--ink)}
-.value p{color:#6a4f5e;margin-top:4px}
+.value{display:grid;grid-template-columns:70px 1fr;gap:18px;align-items:start;background:linear-gradient(160deg,rgba(91,58,148,.28),rgba(21,13,51,.6));border:1px solid var(--line);border-radius:22px;padding:24px 26px;backdrop-filter:blur(6px)}
+.value .n{font:700 40px Amiri,serif;color:var(--rose)}
+.value h3{font-size:24px;color:var(--gold2)}
+.value p{color:var(--muted);margin-top:4px}
 
 .services .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
 .services .aside{position:sticky;top:120px;align-self:start}
 .services .aside svg{width:100%;max-width:340px;margin-top:30px}
-.list{border-top:2px solid var(--ink)}
-.item{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:30px 4px;border-bottom:1px solid rgba(42,15,31,.15);transition:padding .35s,background .35s}
-.item:hover{padding-inline:18px;background:var(--blush)}
-.item .no{font:700 18px "Reem Kufi",serif;color:var(--berry)}
-.item h3{font-size:30px}
-.item p{color:#6a4f5e;font-size:16px;margin-top:4px}
-.item .price{font:700 26px "Reem Kufi",serif;color:var(--berry);white-space:nowrap}
-.item .price small{display:block;font:700 13px Almarai,sans-serif;color:#8a6e7c}
+.list{border-top:1px solid var(--gold)}
+.item{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:30px 4px;border-bottom:1px solid var(--line);transition:padding .35s,background .35s}
+.item:hover{padding-inline:18px;background:linear-gradient(90deg,rgba(232,115,143,.12),transparent)}
+.item .no{font:700 20px Amiri,serif;color:var(--rose)}
+.item h3{font-size:32px}
+.item p{color:var(--muted);font-size:16px;margin-top:4px}
+.item .price{font:700 28px Amiri,serif;color:var(--gold2);white-space:nowrap}
+.item .price small{display:block;font:700 13px Tajawal,sans-serif;color:var(--muted)}
 
-.gallery{background:var(--ink);color:#fff}
-.gallery h2{color:#fff}
-.gallery .eyebrow{color:var(--champ)}
-.gallery .sub{color:#d8c4cf}
+.gallery .sub{color:var(--muted)}
 .mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:160px;gap:16px;margin-top:56px}
-.tile{border-radius:24px;overflow:hidden;position:relative;transition:transform .5s}
+.tile{border-radius:24px;overflow:hidden;position:relative;border:1px solid var(--line);transition:transform .5s}
 .tile:hover{transform:scale(.98)}
 .tile svg{width:100%;height:100%;display:block}
 .t1{grid-column:span 3;grid-row:span 3}
@@ -104,59 +121,57 @@ h2{font-size:clamp(40px,5vw,62px);margin-top:18px;color:var(--ink)}
 .t3{grid-column:span 2;grid-row:span 2}
 .t4{grid-column:span 2;grid-row:span 1}
 .t5{grid-column:span 2;grid-row:span 1}
-.tag{position:absolute;bottom:16px;right:16px;background:rgba(255,250,245,.95);color:var(--ink);font-weight:800;font-size:14px;padding:7px 16px;border-radius:999px}
+.tag{position:absolute;bottom:16px;right:16px;background:rgba(11,8,32,.8);border:1px solid var(--line);color:var(--gold2);font-weight:700;font-size:14px;padding:7px 16px;border-radius:999px;backdrop-filter:blur(6px)}
 
 .team .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
 .people{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
-.person{background:#fff;border-radius:30px;padding:30px 26px 34px;text-align:center;box-shadow:0 30px 50px -40px rgba(42,15,31,.5);transition:transform .4s}
+.person{background:linear-gradient(170deg,rgba(91,58,148,.25),rgba(21,13,51,.7));border:1px solid var(--line);border-radius:30px;padding:30px 26px 34px;text-align:center;transition:transform .4s}
 .person:hover{transform:translateY(-8px)}
-.person .face{width:150px;height:150px;margin:0 auto;border-radius:50%;overflow:hidden;border:6px solid var(--blush)}
+.person .face{width:150px;height:150px;margin:0 auto;border-radius:50%;overflow:hidden;border:2px solid var(--gold)}
 .person .face svg{width:100%;height:100%;display:block}
-.person h3{margin-top:22px;font-size:24px}
-.person p{color:#8a6e7c;font-size:15px}
+.person h3{margin-top:22px;font-size:28px;color:var(--gold2)}
+.person p{color:var(--muted);font-size:15px}
 
-.voices{background:var(--blush)}
 .vgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:56px}
-.v{background:var(--paper);border-radius:30px;padding:40px 36px;position:relative}
-.v::before{content:"“";position:absolute;top:-18px;right:30px;font:700 110px "Reem Kufi",serif;color:var(--champ);line-height:1}
-.v p{font:700 22px/1.7 "Reem Kufi",serif;color:var(--ink)}
-.v b{display:block;margin-top:22px;font-size:15px;color:var(--berry)}
-.v .stars{color:var(--champ);letter-spacing:4px;margin-top:14px;font-size:18px}
+.v{background:linear-gradient(160deg,rgba(91,58,148,.3),rgba(11,8,32,.8));border:1px solid var(--line);border-radius:30px;padding:40px 36px;position:relative}
+.v::before{content:"“";position:absolute;top:-18px;right:30px;font:700 110px Amiri,serif;color:var(--gold);line-height:1;opacity:.8}
+.v p{font:700 24px/1.7 Amiri,serif;color:var(--text)}
+.v b{display:block;margin-top:22px;font-size:15px;color:var(--rose)}
+.v .stars{color:var(--gold);letter-spacing:4px;margin-top:14px;font-size:18px}
 
-.book{background:var(--paper)}
 .book .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
-.bookcard{background:var(--ink);color:#fff;border-radius:36px;padding:44px 40px;position:relative;overflow:hidden}
-.bookcard::after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:var(--berry);bottom:-110px;left:-90px;opacity:.55}
-.bookcard h2{color:#fff;font-size:48px}
-.bookcard p{color:#d8c4cf;margin-top:16px;position:relative;z-index:1}
-.bookcard ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px;position:relative;z-index:1;font-weight:700}
-.bookcard li::before{content:"✦ ";color:var(--champ)}
-form.f{background:#fff;border-radius:36px;padding:40px;box-shadow:0 40px 70px -50px rgba(42,15,31,.6);display:grid;gap:22px}
-form.f label{display:grid;gap:8px;font-weight:800;font-size:15px}
-form.f input{font:inherit;font-weight:600;padding:15px 18px;border:2px solid var(--blush);border-radius:16px;background:var(--paper);color:var(--ink);transition:border-color .2s}
-form.f input:focus{outline:none;border-color:var(--berry)}
-.lbl{font-weight:800;font-size:15px}
+.bookcard{background:linear-gradient(160deg,var(--plum),var(--night2));border:1px solid var(--line);border-radius:36px;padding:44px 40px;position:relative;overflow:hidden}
+.bookcard::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(232,115,143,.45),transparent 70%);bottom:-120px;left:-100px}
+.bookcard h2{font-size:50px}
+.bookcard p{color:var(--muted);margin-top:16px;position:relative;z-index:1}
+.bookcard ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px;position:relative;z-index:1;font-weight:700;color:var(--text)}
+.bookcard li::before{content:"✦ ";color:var(--gold)}
+form.f{background:rgba(21,13,51,.8);border:1px solid var(--line);border-radius:36px;padding:40px;display:grid;gap:22px;backdrop-filter:blur(10px)}
+form.f label{display:grid;gap:8px;font-weight:700;font-size:15px;color:var(--muted)}
+form.f input{font:inherit;font-weight:600;padding:15px 18px;border:1px solid var(--line);border-radius:16px;background:rgba(11,8,32,.6);color:var(--text);transition:border-color .2s}
+form.f input::placeholder{color:#7d6b9c}
+form.f input:focus{outline:none;border-color:var(--gold)}
+.lbl{font-weight:700;font-size:15px;color:var(--muted)}
 .days{display:flex;flex-wrap:wrap;gap:10px}
-.day{border:2px solid var(--blush);background:var(--paper);padding:11px 18px;border-radius:999px;font:800 15px Almarai,sans-serif;color:var(--ink);cursor:pointer;transition:all .2s}
-.day:hover{border-color:var(--clay)}
-.day[aria-pressed="true"]{background:var(--berry);border-color:var(--berry);color:#fff}
+.day{border:1px solid var(--line);background:transparent;padding:11px 18px;border-radius:999px;font:700 15px Tajawal,sans-serif;color:var(--text);cursor:pointer;transition:all .2s}
+.day:hover{border-color:var(--rose)}
+.day[aria-pressed="true"]{background:linear-gradient(135deg,var(--gold),#c99a4a);border-color:transparent;color:var(--night)}
 .times{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.time{border:2px solid var(--blush);background:var(--paper);padding:11px 0;border-radius:14px;font:800 15px Almarai,sans-serif;color:var(--ink);cursor:pointer;transition:all .2s}
-.time[aria-pressed="true"]{background:var(--champ);border-color:var(--champ);color:var(--ink)}
-form.f button{background:var(--berry);color:#fff;border:0;padding:19px;border-radius:16px;font:800 18px Almarai,sans-serif;cursor:pointer;transition:background .25s}
-form.f button:hover{background:var(--ink)}
-.msg{font-weight:800;min-height:24px;color:var(--berry)}
+.time{border:1px solid var(--line);background:transparent;padding:11px 0;border-radius:14px;font:700 15px Tajawal,sans-serif;color:var(--text);cursor:pointer;transition:all .2s}
+.time[aria-pressed="true"]{background:var(--rose);border-color:var(--rose);color:#fff}
+form.f button{background:linear-gradient(135deg,var(--rose),#c2456b);color:#fff;border:0;padding:19px;border-radius:16px;font:800 18px Tajawal,sans-serif;cursor:pointer;box-shadow:0 18px 40px -18px rgba(232,115,143,.9);transition:transform .25s}
+form.f button:hover{transform:translateY(-2px)}
+.msg{font-weight:700;min-height:24px;color:var(--rose)}
 
-.visit{background:var(--cream)}
 .visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
 .info{display:grid;gap:14px;margin-top:30px}
-.info div{display:flex;gap:16px;align-items:center;background:#fff;border-radius:20px;padding:18px 22px;font-weight:700}
-.info i{width:46px;height:46px;border-radius:14px;background:var(--blush);display:grid;place-items:center;font-style:normal;color:var(--berry);font-size:20px;flex:none}
-.map{border-radius:36px;overflow:hidden;height:440px;box-shadow:0 40px 70px -50px rgba(42,15,31,.6)}
+.info div{display:flex;gap:16px;align-items:center;background:rgba(21,13,51,.7);border:1px solid var(--line);border-radius:20px;padding:18px 22px;font-weight:700;color:var(--text)}
+.info i{width:46px;height:46px;border-radius:14px;background:rgba(233,199,123,.12);display:grid;place-items:center;font-style:normal;color:var(--gold);font-size:20px;flex:none}
+.map{border-radius:36px;overflow:hidden;height:440px;border:1px solid var(--line);box-shadow:0 40px 90px -40px rgba(91,58,148,.9)}
 .map svg{width:100%;height:100%;display:block}
 
-footer{background:var(--ink);color:#cdb8c4;padding:44px 0;text-align:center;font-size:14px}
-footer b{color:var(--champ);font:700 22px "Reem Kufi",serif;display:block;margin-bottom:8px}
+footer{background:rgba(11,8,32,.9);color:var(--muted);padding:44px 0;text-align:center;font-size:14px;border-top:1px solid var(--line)}
+footer b{color:var(--gold2);font:700 24px Amiri,serif;display:block;margin-bottom:8px}
 
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease}
 .reveal.on{opacity:1;transform:none}
@@ -184,7 +199,7 @@ footer b{color:var(--champ);font:700 22px "Reem Kufi",serif;display:block;margin
 <header>
   <div class="wrap">
     <a class="logo" href="#top">
-      <svg viewBox="0 0 42 42" aria-hidden="true"><path d="M8 38 V18 A13 13 0 0 1 34 18 V38 Z" fill="#8c1c4b"/><path d="M14 38 V20 A7 7 0 0 1 28 20 V38 Z" fill="#fffaf5"/><circle cx="21" cy="21" r="3.2" fill="#d9b77a"/></svg>
+      <svg viewBox="0 0 42 42" aria-hidden="true"><path d="M8 38 V18 A13 13 0 0 1 34 18 V38 Z" fill="#5b3a94"/><path d="M14 38 V20 A7 7 0 0 1 28 20 V38 Z" fill="#e9c77b"/><circle cx="21" cy="21" r="3.2" fill="#e8738f"/></svg>
       صالون نموذج
     </a>
     <nav>
@@ -220,39 +235,43 @@ footer b{color:var(--champ);font:700 22px "Reem Kufi",serif;display:block;margin
         <div class="arch">
           <svg viewBox="0 0 500 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
             <defs>
-              <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dcd8"/><stop offset="1" stop-color="#d98b7a"/></linearGradient>
+              <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f3f"/><stop offset=".6" stop-color="#150d33"/><stop offset="1" stop-color="#0b0820"/></linearGradient>
+              <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e8738f" stop-opacity=".55"/><stop offset="1" stop-color="#e8738f" stop-opacity="0"/></radialGradient>
             </defs>
             <rect width="500" height="600" fill="url(#bg1)"/>
-            <circle cx="250" cy="250" r="170" fill="#fffaf5" opacity=".35"/>
+            <circle cx="250" cy="260" r="200" fill="url(#glow)"/>
+            <circle cx="250" cy="260" r="150" fill="none" stroke="#e9c77b" stroke-opacity=".35" stroke-width="1"/>
+            <circle cx="250" cy="260" r="180" fill="none" stroke="#b59cf0" stroke-opacity=".25" stroke-width="1" stroke-dasharray="4 8"/>
             <g transform="translate(250 260)">
-              <g fill="#8c1c4b" opacity=".92">
-                <path d="M0 -20 C 60 -90 90 -20 0 40 C -90 -20 -60 -90 0 -20Z" transform="rotate(0)"/>
+              <g fill="#5b3a94" opacity=".85">
+                <path d="M0 -20 C 60 -90 90 -20 0 40 C -90 -20 -60 -90 0 -20Z"/>
                 <path d="M0 -20 C 60 -90 90 -20 0 40 C -90 -20 -60 -90 0 -20Z" transform="rotate(72)"/>
                 <path d="M0 -20 C 60 -90 90 -20 0 40 C -90 -20 -60 -90 0 -20Z" transform="rotate(144)"/>
                 <path d="M0 -20 C 60 -90 90 -20 0 40 C -90 -20 -60 -90 0 -20Z" transform="rotate(216)"/>
                 <path d="M0 -20 C 60 -90 90 -20 0 40 C -90 -20 -60 -90 0 -20Z" transform="rotate(288)"/>
               </g>
-              <g fill="#b8386b" opacity=".85">
+              <g fill="#e8738f" opacity=".9">
                 <path d="M0 -10 C 30 -50 50 -10 0 20 C -50 -10 -30 -50 0 -10Z" transform="rotate(36)"/>
                 <path d="M0 -10 C 30 -50 50 -10 0 20 C -50 -10 -30 -50 0 -10Z" transform="rotate(108)"/>
                 <path d="M0 -10 C 30 -50 50 -10 0 20 C -50 -10 -30 -50 0 -10Z" transform="rotate(180)"/>
                 <path d="M0 -10 C 30 -50 50 -10 0 20 C -50 -10 -30 -50 0 -10Z" transform="rotate(252)"/>
                 <path d="M0 -10 C 30 -50 50 -10 0 20 C -50 -10 -30 -50 0 -10Z" transform="rotate(324)"/>
               </g>
-              <circle r="22" fill="#d9b77a"/>
-              <circle r="8" fill="#2a0f1f" opacity=".5"/>
+              <circle r="22" fill="#e9c77b"/>
+              <circle r="8" fill="#0b0820"/>
             </g>
-            <path d="M250 430 Q230 500 240 600" stroke="#8c1c4b" stroke-width="6" fill="none" opacity=".6"/>
-            <path d="M240 520 Q200 490 170 500 Q200 530 240 520Z" fill="#8fa58a"/>
-            <path d="M242 560 Q290 530 320 545 Q290 575 242 560Z" fill="#8fa58a"/>
+            <path d="M250 430 Q230 500 240 600" stroke="#e9c77b" stroke-width="3" fill="none" opacity=".5"/>
+            <path d="M240 520 Q200 490 170 500 Q200 530 240 520Z" fill="#5b3a94"/>
+            <path d="M242 560 Q290 530 320 545 Q290 575 242 560Z" fill="#5b3a94"/>
+            <g fill="#f5dfa6"><circle cx="90" cy="120" r="2"/><circle cx="400" cy="90" r="1.6"/><circle cx="420" cy="380" r="2"/><circle cx="70" cy="420" r="1.5"/></g>
           </svg>
         </div>
         <svg class="badge" viewBox="0 0 170 170" aria-hidden="true">
           <defs><path id="circ" d="M85 85 m-64 0 a64 64 0 1 1 128 0 a64 64 0 1 1 -128 0"/></defs>
-          <circle cx="85" cy="85" r="84" fill="#d9b77a"/>
+          <circle cx="85" cy="85" r="84" fill="#e9c77b"/>
           <text><textPath href="#circ">احجزي موعدكِ • صالون نموذج • </textPath></text>
-          <circle cx="85" cy="85" r="18" fill="#8c1c4b"/>
-          <path d="M85 75 l4 8 l8 1 l-6 6 l2 8 l-8 -4 l-8 4 l2 -8 l-6 -6 l8 -1z" fill="#d9b77a"/>
+          <circle cx="85" cy="85" r="18" fill="#2a0f3f"/>
+          <path d="M85 75 l4 8 l8 1 l-6 6 l2 8 l-8 -4 l-8 4 l2 -8 l-6 -6 l8 -1z" fill="#e9c77b"/>
         </svg>
         <div class="floaty">تقييم الزبونات<b>4.9 ★</b></div>
       </div>
@@ -271,7 +290,7 @@ footer b{color:var(--champ);font:700 22px "Reem Kufi",serif;display:block;margin
   <div class="wrap">
     <div class="reveal">
       <span class="eyebrow">من نحن</span>
-      <h2>نصنع الجمال <em style="font-style:normal;color:var(--berry)">بهدوء</em> وثقة</h2>
+      <h2>نصنع الجمال <span style="color:var(--gold2)">بهدوء</span> وثقة</h2>
       <p class="quote" style="margin-top:40px">لا نبيع خدمة فقط، نحن نُعيد إليكِ <em>إحساسكِ بنفسكِ</em> منذ اللحظة التي تدخلين فيها.</p>
     </div>
     <div class="values">
@@ -289,9 +308,9 @@ footer b{color:var(--champ);font:700 22px "Reem Kufi",serif;display:block;margin
       <h2>قائمة<br>جمالكِ</h2>
       <p class="sub">الأسعار افتراضية للعرض فقط، وتُحدَّد بدقة من صاحبة الخدمة.</p>
       <svg viewBox="0 0 340 260" aria-hidden="true">
-        <path d="M30 230 Q170 40 310 230" stroke="#d9b77a" stroke-width="4" fill="none"/>
-        <g fill="#f6dcd8"><circle cx="90" cy="150" r="34"/><circle cx="170" cy="110" r="34"/><circle cx="250" cy="150" r="34"/></g>
-        <g fill="#b8386b"><circle cx="90" cy="150" r="9"/><circle cx="170" cy="110" r="9"/><circle cx="250" cy="150" r="9"/></g>
+        <path d="M30 230 Q170 40 310 230" stroke="#e9c77b" stroke-width="1.5" fill="none" opacity=".7"/>
+        <g fill="#5b3a94" opacity=".8"><circle cx="90" cy="150" r="34"/><circle cx="170" cy="110" r="34"/><circle cx="250" cy="150" r="34"/></g>
+        <g fill="#e8738f"><circle cx="90" cy="150" r="9"/><circle cx="170" cy="110" r="9"/><circle cx="250" cy="150" r="9"/></g>
       </svg>
     </div>
     <div class="list">
@@ -312,24 +331,24 @@ footer b{color:var(--champ);font:700 22px "Reem Kufi",serif;display:block;margin
       <p class="sub">رسوم توضيحية تمثل أسلوبنا، ويمكن استبدالها بصور الصالون الحقيقية.</p>
     </div>
     <div class="mosaic">
-      <div class="tile t1 reveal" style="background:#8c1c4b">
-        <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice"><circle cx="200" cy="200" r="150" fill="#f6dcd8" opacity=".2"/><path d="M200 80 Q280 200 200 330 Q120 200 200 80Z" fill="#fffaf5" opacity=".9"/><path d="M200 120 Q240 200 200 290 Q160 200 200 120Z" fill="#d9b77a"/></svg>
+      <div class="tile t1 reveal" style="background:linear-gradient(160deg,#5b3a94,#2a0f3f)">
+        <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice"><circle cx="200" cy="200" r="150" fill="#e8738f" opacity=".12"/><path d="M200 80 Q280 200 200 330 Q120 200 200 80Z" fill="#f5dfa6" opacity=".85"/><path d="M200 120 Q240 200 200 290 Q160 200 200 120Z" fill="#e8738f"/></svg>
         <span class="tag">قص عصري</span>
       </div>
-      <div class="tile t2 reveal" style="background:#d98b7a">
-        <svg viewBox="0 0 600 160" preserveAspectRatio="xMidYMid slice"><path d="M0 130 Q150 20 300 130 T600 130 V160 H0Z" fill="#8c1c4b" opacity=".7"/><circle cx="480" cy="50" r="30" fill="#fffaf5"/></svg>
+      <div class="tile t2 reveal" style="background:linear-gradient(90deg,#150d33,#2a0f3f)">
+        <svg viewBox="0 0 600 160" preserveAspectRatio="xMidYMid slice"><path d="M0 130 Q150 20 300 130 T600 130 V160 H0Z" fill="#5b3a94" opacity=".8"/><circle cx="480" cy="50" r="30" fill="#e9c77b"/></svg>
         <span class="tag">صبغة ناعمة</span>
       </div>
-      <div class="tile t3 reveal" style="background:#2a0f1f">
-        <svg viewBox="0 0 300 300"><g fill="#b8386b"><circle cx="150" cy="100" r="40"/><circle cx="190" cy="150" r="40"/><circle cx="150" cy="200" r="40"/><circle cx="110" cy="150" r="40"/></g><circle cx="150" cy="150" r="22" fill="#d9b77a"/></svg>
+      <div class="tile t3 reveal" style="background:#0b0820">
+        <svg viewBox="0 0 300 300"><g fill="#e8738f" opacity=".85"><circle cx="150" cy="100" r="40"/><circle cx="190" cy="150" r="40"/><circle cx="150" cy="200" r="40"/><circle cx="110" cy="150" r="40"/></g><circle cx="150" cy="150" r="22" fill="#e9c77b"/></svg>
         <span class="tag">عناية</span>
       </div>
-      <div class="tile t4 reveal" style="background:#f6dcd8">
-        <svg viewBox="0 0 300 200"><path d="M40 170 Q150 0 260 170" stroke="#8c1c4b" stroke-width="14" fill="none"/><circle cx="150" cy="120" r="24" fill="#d9b77a"/></svg>
+      <div class="tile t4 reveal" style="background:#2a0f3f">
+        <svg viewBox="0 0 300 200"><path d="M40 170 Q150 0 260 170" stroke="#e9c77b" stroke-width="10" fill="none"/><circle cx="150" cy="120" r="24" fill="#e8738f"/></svg>
         <span class="tag">تصفيف</span>
       </div>
-      <div class="tile t5 reveal" style="background:#8fa58a">
-        <svg viewBox="0 0 300 200"><path d="M150 30 C190 80 230 100 230 140 C230 180 150 190 150 190 C150 190 70 180 70 140 C70 100 110 80 150 30Z" fill="#fffaf5"/></svg>
+      <div class="tile t5 reveal" style="background:#150d33">
+        <svg viewBox="0 0 300 200"><path d="M150 30 C190 80 230 100 230 140 C230 180 150 190 150 190 C150 190 70 180 70 140 C70 100 110 80 150 30Z" fill="#b59cf0" opacity=".85"/></svg>
         <span class="tag">لمسة طبيعية</span>
       </div>
     </div>
@@ -347,15 +366,15 @@ footer b{color:var(--champ);font:700 22px "Reem Kufi",serif;display:block;margin
     </div>
     <div class="people">
       <div class="person reveal">
-        <div class="face"><svg viewBox="0 0 150 150"><rect width="150" height="150" fill="#f6dcd8"/><path d="M30 150 Q35 100 75 98 Q115 100 120 150Z" fill="#8c1c4b"/><circle cx="75" cy="70" r="30" fill="#e9b8a0"/><path d="M42 64 Q44 30 75 30 Q106 30 108 64 Q96 46 75 46 Q54 46 42 64Z" fill="#2a0f1f"/></svg></div>
+        <div class="face"><svg viewBox="0 0 150 150"><rect width="150" height="150" fill="#2a0f3f"/><path d="M30 150 Q35 100 75 98 Q115 100 120 150Z" fill="#e8738f"/><circle cx="75" cy="70" r="30" fill="#e9b8a0"/><path d="M42 64 Q44 30 75 30 Q106 30 108 64 Q96 46 75 46 Q54 46 42 64Z" fill="#0b0820"/></svg></div>
         <h3>ياسمين</h3><p>خبيرة قص وتصفيف</p>
       </div>
       <div class="person reveal">
-        <div class="face"><svg viewBox="0 0 150 150"><rect width="150" height="150" fill="#d9b77a"/><path d="M30 150 Q35 100 75 98 Q115 100 120 150Z" fill="#fffaf5"/><circle cx="75" cy="70" r="30" fill="#d9a88c"/><path d="M40 80 Q42 36 75 36 Q108 36 110 80 Q104 56 75 56 Q46 56 40 80Z" fill="#8c1c4b"/></svg></div>
+        <div class="face"><svg viewBox="0 0 150 150"><rect width="150" height="150" fill="#150d33"/><path d="M30 150 Q35 100 75 98 Q115 100 120 150Z" fill="#e9c77b"/><circle cx="75" cy="70" r="30" fill="#d9a88c"/><path d="M40 80 Q42 36 75 36 Q108 36 110 80 Q104 56 75 56 Q46 56 40 80Z" fill="#5b3a94"/></svg></div>
         <h3>لين</h3><p>خبيرة تلوين وصبغات</p>
       </div>
       <div class="person reveal">
-        <div class="face"><svg viewBox="0 0 150 150"><rect width="150" height="150" fill="#8fa58a"/><path d="M30 150 Q35 100 75 98 Q115 100 120 150Z" fill="#b8386b"/><circle cx="75" cy="70" r="30" fill="#e9b8a0"/><path d="M44 74 Q40 30 75 28 Q110 30 106 74 Q100 50 75 50 Q50 50 44 74Z" fill="#5a2c1f"/></svg></div>
+        <div class="face"><svg viewBox="0 0 150 150"><rect width="150" height="150" fill="#5b3a94"/><path d="M30 150 Q35 100 75 98 Q115 100 120 150Z" fill="#e8738f"/><circle cx="75" cy="70" r="30" fill="#e9b8a0"/><path d="M44 74 Q40 30 75 28 Q110 30 106 74 Q100 50 75 50 Q50 50 44 74Z" fill="#2a0f3f"/></svg></div>
         <h3>سارا</h3><p>خبيرة عناية بالبشرة</p>
       </div>
     </div>
@@ -378,7 +397,7 @@ footer b{color:var(--champ);font:700 22px "Reem Kufi",serif;display:block;margin
 <section id="book" class="book">
   <div class="wrap">
     <div class="bookcard reveal">
-      <span class="eyebrow" style="color:var(--champ)">احجزي موعدكِ</span>
+      <span class="eyebrow">احجزي موعدكِ</span>
       <h2 style="margin-top:14px">جاهزة لإطلالتكِ الجديدة؟</h2>
       <p>اختاري اليوم والساعة، وسنؤكد موعدكِ عبر الهاتف خلال ساعات قليلة.</p>
       <ul>
@@ -418,14 +437,14 @@ footer b{color:var(--champ);font:700 22px "Reem Kufi",serif;display:block;margin
     </div>
     <div class="map reveal">
       <svg viewBox="0 0 500 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <rect width="500" height="440" fill="#f6dcd8"/>
-        <path d="M0 300 Q120 240 250 290 T500 260" stroke="#fffaf5" stroke-width="26" fill="none"/>
-        <path d="M120 0 Q180 200 110 440" stroke="#fffaf5" stroke-width="18" fill="none"/>
-        <path d="M360 0 L330 440" stroke="#fffaf5" stroke-width="14" fill="none"/>
-        <rect x="40" y="60" width="80" height="60" rx="12" fill="#d9b77a" opacity=".6"/>
-        <rect x="380" y="340" width="90" height="70" rx="12" fill="#8fa58a" opacity=".5"/>
-        <path d="M250 180 C 230 150 200 160 200 190 C 200 215 250 240 250 240 C 250 240 300 215 300 190 C 300 160 270 150 250 180Z" fill="#8c1c4b"/>
-        <circle cx="250" cy="186" r="9" fill="#fffaf5"/>
+        <rect width="500" height="440" fill="#150d33"/>
+        <path d="M0 300 Q120 240 250 290 T500 260" stroke="#5b3a94" stroke-width="26" fill="none" opacity=".6"/>
+        <path d="M120 0 Q180 200 110 440" stroke="#5b3a94" stroke-width="18" fill="none" opacity=".5"/>
+        <path d="M360 0 L330 440" stroke="#5b3a94" stroke-width="14" fill="none" opacity=".5"/>
+        <rect x="40" y="60" width="80" height="60" rx="12" fill="#e9c77b" opacity=".25"/>
+        <rect x="380" y="340" width="90" height="70" rx="12" fill="#e8738f" opacity=".25"/>
+        <path d="M250 180 C 230 150 200 160 200 190 C 200 215 250 240 250 240 C 250 240 300 215 300 190 C 300 160 270 150 250 180Z" fill="#e8738f"/>
+        <circle cx="250" cy="186" r="9" fill="#0b0820"/>
       </svg>
     </div>
   </div>
@@ -468,12 +487,12 @@ form.addEventListener('submit', e => {
   const d = new FormData(form);
   const name = (d.get('name') || '').trim();
   const phone = (d.get('phone') || '').replace(/[\s-]/g, '');
-  const fail = t => { msg.style.color = '#8c1c4b'; msg.textContent = t; };
+  const fail = t => { msg.style.color = '#e8738f'; msg.textContent = t; };
   if (!name) return fail('أدخلي اسمكِ الكامل.');
   if (!/^09\d{8}$/.test(phone)) return fail('أدخلي رقماً سورياً صحيحاً يبدأ بـ 09.');
   if (!chosenDay) return fail('اختاري يوماً للحجز.');
   if (!chosenTime) return fail('اختاري الساعة المناسبة.');
-  msg.style.color = '#2a0f1f';
+  msg.style.color = '#e9c77b';
   msg.textContent = 'شكراً ' + name + '، تم استلام طلبكِ ليوم ' + chosenDay + ' الساعة ' + chosenTime + '.';
   form.reset();
   chosenDay = ''; chosenTime = '';
