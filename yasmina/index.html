@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صالون ياسمينة | صالون تجميل نسائي في المزة، دمشق</title>
+<meta name="description" content="صالون ياسمينة في المزة، دمشق: شعر، مكياج، أظافر، وعناية بالبشرة. قائمة الخدمات بالأسعار وحجز الموعد عبر واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans: ['Cairo', 'Tahoma', 'sans-serif'], display: ['Amiri', 'Cairo', 'serif'] },
+      colors: {
+        ink: { 950: '#07050b', 900: '#0d0914', 800: '#151020', 700: '#1f1730' },
+        plum: { 600: '#5b2a86', 500: '#7c3aed', 400: '#a46bf5' },
+        rose: { 500: '#ff4fa3', 400: '#ff7ab9', 300: '#ffb3d6', 100: '#ffe4f1' },
+        gold: { 500: '#d4af37', 400: '#e6c766', 300: '#f5dc8a' },
+        silver: { 300: '#dfe3ea', 400: '#c4c9d4' }
+      },
+      boxShadow: {
+        glow: '0 20px 50px -18px rgba(255,79,163,.65)',
+        card: '0 30px 60px -35px rgba(0,0,0,.9)'
+      }
+    }
+  }
+}
+</script>
+<style>
+/* VOICE: فخم، ليلي، نسائي واثق
+   IDEA: سهرة في صالون أنيق: صور حقيقية دافئة فوق ليل أسود بنفسجي
+   PICTURE: صورة واجهة كاملة لصالون بمرايا دائرية، وبطاقات خدمات مصوّرة
+   COLOUR and TYPE: أسود عميق، وردي، زهري خفيف، بنفسجي، ذهبي وفضي؛ Amiri للاسم وCairo لكل النصوص
+   LAYOUT: واجهة بعرض الشاشة، من نحن بصورة وقيم، خدمات مصوّرة ثم قائمة أسعار، حجز مع تذكرة، معرض أفقي، دوام وخريطة */
+body{background:#07050b;color:#f6f0fb;overflow-x:clip}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.on{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.glass{background:rgba(13,9,20,.62);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%)}
+.grad-text{background:linear-gradient(110deg,#ffe4f1 0%,#ff7ab9 35%,#a46bf5 65%,#f5dc8a 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.btn-main{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(120deg,#ff4fa3,#7c3aed,#ff4fa3);background-size:220% 100%;transition:background-position .6s ease,transform .25s ease,box-shadow .35s ease}
+.btn-main::before{content:"";position:absolute;top:0;left:-75%;width:50%;height:100%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);transition:left .7s ease}
+.btn-main:hover{background-position:100% 0;transform:translateY(-3px);box-shadow:0 22px 46px -14px rgba(124,58,237,.8),0 0 28px rgba(255,79,163,.5)}
+.btn-main:hover::before{left:130%}
+.btn-main:active{transform:scale(.97)}
+.btn-line{border:2px solid transparent;background:linear-gradient(#0d0914,#0d0914) padding-box,linear-gradient(120deg,#f5dc8a,#dfe3ea,#d4af37) border-box;transition:all .3s ease}
+.btn-line:hover{color:#0d0914;background:linear-gradient(120deg,#f5dc8a,#fff,#d4af37) padding-box,linear-gradient(120deg,#f5dc8a,#dfe3ea,#d4af37) border-box;transform:translateY(-3px)}
+.rip{position:absolute;border-radius:50%;transform:scale(0);background:rgba(255,255,255,.45);animation:rip .65s ease-out;pointer-events:none}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+.dots{background-image:linear-gradient(to left,transparent,transparent);border-bottom:2px dotted rgba(196,201,212,.25)}
+.no-bar::-webkit-scrollbar{display:none}.no-bar{scrollbar-width:none}
+.fab::after{content:"";position:absolute;inset:0;border-radius:9999px;border:2px solid #25d366;animation:pulse 2s ease-out infinite}
+@keyframes pulse{to{transform:scale(1.4);opacity:0}}
+input[type=date]::-webkit-calendar-picker-indicator{filter:invert(1) opacity(.7)}
+select option{background:#151020;color:#f6f0fb}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<!-- NAVBAR -->
+<header id="nav" class="fixed inset-x-0 top-0 z-50 transition-all duration-300">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div id="navInner" class="mt-3 flex items-center justify-between gap-4 rounded-2xl border border-white/10 glass px-4 py-3 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-rose-500 to-plum-500 shadow-glow"><i data-lucide="flower-2" class="h-5 w-5 text-white"></i></span>
+        <span class="font-display text-2xl font-bold text-gold-300">صالون ياسمينة</span>
+      </a>
+      <nav class="hidden items-center gap-7 text-[15px] font-semibold text-silver-300 lg:flex">
+        <a href="#about" class="transition hover:text-rose-300">من نحن</a>
+        <a href="#services" class="transition hover:text-rose-300">الخدمات</a>
+        <a href="#gallery" class="transition hover:text-rose-300">أعمالنا</a>
+        <a href="#contact" class="transition hover:text-rose-300">اتصلي بنا</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="#book" class="btn-main hidden rounded-full px-5 py-2.5 text-sm font-bold text-white sm:inline-flex">احجزي موعدك</a>
+        <button id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" class="grid h-11 w-11 place-items-center rounded-xl border border-white/10 text-silver-300 transition hover:border-rose-400 hover:text-rose-300 lg:hidden"><i data-lucide="menu" class="h-5 w-5"></i></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="mt-2 hidden overflow-hidden rounded-2xl border border-white/10 glass lg:hidden">
+      <nav class="flex flex-col p-2 text-base font-semibold text-silver-300">
+        <a href="#about" class="rounded-xl px-4 py-3 transition hover:bg-white/5 hover:text-rose-300">من نحن</a>
+        <a href="#services" class="rounded-xl px-4 py-3 transition hover:bg-white/5 hover:text-rose-300">الخدمات</a>
+        <a href="#gallery" class="rounded-xl px-4 py-3 transition hover:bg-white/5 hover:text-rose-300">أعمالنا</a>
+        <a href="#contact" class="rounded-xl px-4 py-3 transition hover:bg-white/5 hover:text-rose-300">اتصلي بنا</a>
+        <a href="#book" class="btn-main m-2 rounded-xl px-4 py-3 text-center font-bold text-white">احجزي موعدك</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="top" class="relative isolate flex min-h-[100svh] items-end overflow-hidden pb-14 pt-32 sm:items-center sm:pb-20">
+  <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=2000&fit=crop" alt="مقاعد صالون سوداء أمام مرايا دائرية" class="absolute inset-0 -z-20 h-full w-full object-cover" fetchpriority="high">
+  <div class="absolute inset-0 -z-10 bg-gradient-to-l from-ink-950/30 via-ink-950/75 to-ink-950"></div>
+  <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink-950 via-transparent to-ink-950/50"></div>
+  <div class="absolute -top-32 left-1/4 -z-10 h-96 w-96 rounded-full bg-rose-500/25 blur-[120px]"></div>
+  <div class="absolute bottom-0 right-0 -z-10 h-96 w-96 rounded-full bg-plum-500/25 blur-[120px]"></div>
+
+  <div class="mx-auto w-full max-w-7xl px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <span class="reveal inline-flex items-center gap-2 rounded-full border border-gold-400/30 bg-gold-400/10 px-4 py-1.5 text-sm font-semibold text-gold-300"><i data-lucide="map-pin" class="h-4 w-4"></i>في قلب المزة، دمشق</span>
+      <h1 class="reveal d1 mt-6 text-5xl font-black leading-[1.15] sm:text-6xl lg:text-7xl">سهرتك تبدأ<br><span class="grad-text font-display">من ياسمينة</span></h1>
+      <p class="reveal d2 mt-6 max-w-xl text-lg leading-relaxed text-silver-300 sm:text-xl">شعر، مكياج، أظافر، وعناية بالبشرة، بأيدٍ خبيرة وأجواء بيت دمشقي دافئ في قلب المزة.</p>
+      <div class="reveal d3 mt-9 flex flex-wrap gap-3">
+        <a href="#book" class="btn-main inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-bold text-white shadow-glow"><i data-lucide="calendar-heart" class="h-5 w-5"></i>احجزي موعدك الآن</a>
+        <a href="#services" class="btn-line inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-bold text-gold-300"><i data-lucide="sparkles" class="h-5 w-5"></i>شوفي الأسعار</a>
+      </div>
+    </div>
+
+    <div class="reveal mt-14 grid max-w-3xl grid-cols-3 overflow-hidden rounded-2xl border border-white/10 glass">
+      <div class="p-4 text-center sm:p-6"><i data-lucide="clock-3" class="mx-auto mb-2 h-5 w-5 text-rose-400"></i><b class="block text-xl font-extrabold text-gold-300 sm:text-2xl">10 - 9</b><span class="text-xs text-silver-400 sm:text-sm">يومياً عدا الجمعة</span></div>
+      <div class="border-x border-white/10 p-4 text-center sm:p-6"><i data-lucide="award" class="mx-auto mb-2 h-5 w-5 text-rose-400"></i><b class="block text-xl font-extrabold text-gold-300 sm:text-2xl">+12</b><span class="text-xs text-silver-400 sm:text-sm">سنة خبرة</span></div>
+      <div class="p-4 text-center sm:p-6"><i data-lucide="map-pin" class="mx-auto mb-2 h-5 w-5 text-rose-400"></i><b class="block text-xl font-extrabold text-gold-300 sm:text-2xl">المزة</b><span class="text-xs text-silver-400 sm:text-sm">دمشق</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="relative py-24 sm:py-32">
+  <div class="mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-2 lg:gap-20">
+    <div class="reveal relative order-2 lg:order-1">
+      <div class="absolute -inset-4 -z-10 rounded-[2.5rem] bg-gradient-to-br from-rose-500/30 via-plum-500/20 to-gold-500/20 blur-2xl"></div>
+      <div class="overflow-hidden rounded-[2rem] border border-white/10 shadow-card">
+        <img src="https://images.unsplash.com/photo-1626383137804-ff908d2753a2?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1200&fit=crop" alt="خبيرة تجميل داخل صالون أنيق" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 hover:scale-105">
+      </div>
+      <div class="glass absolute -bottom-6 left-6 flex items-center gap-3 rounded-2xl border border-white/10 px-5 py-4 shadow-card">
+        <span class="grid h-11 w-11 place-items-center rounded-full bg-gold-400/15"><i data-lucide="gem" class="h-5 w-5 text-gold-300"></i></span>
+        <div><b class="block text-lg font-extrabold text-white">+12 سنة</b><span class="text-sm text-silver-400">من الخبرة في المزة</span></div>
+      </div>
+    </div>
+    <div class="order-1 lg:order-2">
+      <span class="reveal text-sm font-bold text-rose-400">من نحن</span>
+      <h2 class="reveal d1 mt-3 text-4xl font-extrabold leading-tight sm:text-5xl">من غرفة صغيرة<br><span class="text-gold-300">إلى صالون تثق به زبوناته</span></h2>
+      <p class="reveal d2 mt-6 font-display text-2xl leading-relaxed text-white">بدأ صالون ياسمينة غرفةً صغيرة في حي المزة، وكبر بثقة زبوناته.</p>
+      <p class="reveal d2 mt-4 text-lg leading-relaxed text-silver-400">نهتم بكل تفصيلة: من استشارة اللون المناسب لبشرتك، إلى تسريحة العرس التي تبقى ثابتة حتى آخر السهرة.</p>
+      <p class="reveal d3 mt-3 text-lg leading-relaxed text-silver-400">نستخدم منتجات أصلية، ونعقّم الأدوات بعد كل زبونة، ونخصص قسماً هادئاً للمحجبات والعرائس.</p>
+      <ul class="mt-9 grid gap-4 sm:grid-cols-3" id="vals"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="relative border-y border-white/5 bg-gradient-to-b from-ink-900 to-ink-950 py-24 sm:py-32">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="mx-auto max-w-2xl text-center">
+      <span class="reveal text-sm font-bold text-rose-400">الخدمات</span>
+      <h2 class="reveal d1 mt-3 text-4xl font-extrabold sm:text-5xl">قائمة الخدمات</h2>
+      <p class="reveal d2 mt-4 text-lg text-silver-400">الأسعار واضحة من البداية، واختاري ما يناسبك.</p>
+    </div>
+    <div id="svcCards" class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
+    <div class="reveal relative mx-auto mt-16 max-w-5xl overflow-hidden rounded-[2rem] border border-gold-400/30 bg-ink-800/70 p-6 shadow-card sm:p-12">
+      <div class="pointer-events-none absolute inset-3 rounded-[1.5rem] border border-silver-400/15"></div>
+      <div class="pointer-events-none absolute -left-20 -top-20 h-64 w-64 rounded-full bg-rose-500/15 blur-3xl"></div>
+      <div id="svcList" class="relative grid gap-x-14 gap-y-10 md:grid-cols-2"></div>
+    </div>
+    <p class="mt-6 text-center text-sm text-silver-400">الأسعار أمثلة توضيحية بالليرة السورية، ويحدّدها الصالون.</p>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="book" class="relative py-24 sm:py-32">
+  <div class="absolute right-0 top-1/3 -z-10 h-80 w-80 rounded-full bg-plum-500/20 blur-[120px]"></div>
+  <div class="mx-auto grid max-w-7xl items-start gap-10 px-4 sm:px-6 lg:grid-cols-[1.15fr_.85fr] lg:gap-14">
+    <div>
+      <span class="reveal text-sm font-bold text-rose-400">الحجز</span>
+      <h2 class="reveal d1 mt-3 text-4xl font-extrabold sm:text-5xl">احجزي موعدك</h2>
+      <p class="reveal d2 mt-4 text-lg text-silver-400">اختاري الخدمة واليوم والساعة، وأرسلي التأكيد للصالون على واتساب بضغطة واحدة.</p>
+      <form id="f" novalidate class="reveal d3 mt-9 grid gap-5 rounded-[2rem] border border-white/10 bg-ink-800/60 p-6 shadow-card sm:grid-cols-2 sm:p-9">
+        <label class="grid gap-2 text-sm font-semibold text-silver-300 sm:col-span-2">الاسم
+          <span class="relative"><i data-lucide="user-round" class="pointer-events-none absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-silver-400"></i>
+          <input id="nm" autocomplete="name" placeholder="مثلاً: رنا" class="h-14 w-full rounded-2xl border border-white/10 bg-ink-950/70 pr-12 pl-4 text-base text-white placeholder:text-silver-400/60 outline-none transition focus:border-rose-400 focus:ring-4 focus:ring-rose-500/20"></span></label>
+        <label class="grid gap-2 text-sm font-semibold text-silver-300 sm:col-span-2">رقم الهاتف
+          <span class="relative"><i data-lucide="phone" class="pointer-events-none absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-silver-400"></i>
+          <input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx" dir="ltr" class="h-14 w-full rounded-2xl border border-white/10 bg-ink-950/70 pr-12 pl-4 text-right text-base text-white placeholder:text-silver-400/60 outline-none transition focus:border-rose-400 focus:ring-4 focus:ring-rose-500/20"></span></label>
+        <label class="grid gap-2 text-sm font-semibold text-silver-300">الخدمة
+          <select id="sv" class="h-14 w-full rounded-2xl border border-white/10 bg-ink-950/70 px-4 text-base text-white outline-none transition focus:border-rose-400 focus:ring-4 focus:ring-rose-500/20"></select></label>
+        <label class="grid gap-2 text-sm font-semibold text-silver-300">اليوم
+          <input id="dy" type="date" class="h-14 w-full rounded-2xl border border-white/10 bg-ink-950/70 px-4 text-base text-white outline-none transition focus:border-rose-400 focus:ring-4 focus:ring-rose-500/20"></label>
+        <label class="grid gap-2 text-sm font-semibold text-silver-300 sm:col-span-2">الساعة
+          <select id="hr" class="h-14 w-full rounded-2xl border border-white/10 bg-ink-950/70 px-4 text-base text-white outline-none transition focus:border-rose-400 focus:ring-4 focus:ring-rose-500/20"></select></label>
+        <p id="er" role="alert" class="min-h-[1.25rem] text-sm font-semibold text-rose-300 sm:col-span-2"></p>
+        <button type="submit" class="btn-main inline-flex h-14 items-center justify-center gap-2 rounded-2xl text-lg font-bold text-white shadow-glow sm:col-span-2"><i data-lucide="check-circle-2" class="h-5 w-5"></i>تأكيد الحجز</button>
+      </form>
+    </div>
+
+    <aside id="ticket" aria-live="polite" class="reveal relative mt-2 rounded-[2rem] bg-gradient-to-br from-rose-100 via-white to-gold-300/70 p-7 text-ink-900 shadow-card lg:sticky lg:top-28 lg:mt-24">
+      <span class="absolute -right-4 top-[58%] h-8 w-8 rounded-full bg-ink-950"></span>
+      <span class="absolute -left-4 top-[58%] h-8 w-8 rounded-full bg-ink-950"></span>
+      <div class="flex items-center gap-3">
+        <span class="grid h-12 w-12 place-items-center rounded-2xl bg-ink-900 text-gold-300"><i data-lucide="ticket" class="h-6 w-6"></i></span>
+        <h3 id="tkT" class="text-2xl font-extrabold text-plum-600">تذكرة موعدك</h3>
+      </div>
+      <dl class="mt-6 grid gap-3 text-base">
+        <div class="flex justify-between gap-3 border-b border-dashed border-plum-600/25 pb-2"><dt class="text-ink-700/70">الاسم</dt><dd id="oN" class="font-bold">—</dd></div>
+        <div class="flex justify-between gap-3 border-b border-dashed border-plum-600/25 pb-2"><dt class="text-ink-700/70">الخدمة</dt><dd id="oS" class="font-bold">—</dd></div>
+        <div class="flex justify-between gap-3 border-b border-dashed border-plum-600/25 pb-2"><dt class="text-ink-700/70">اليوم</dt><dd id="oD" class="font-bold">—</dd></div>
+        <div class="flex justify-between gap-3 border-b border-dashed border-plum-600/25 pb-2"><dt class="text-ink-700/70">الساعة</dt><dd id="oH" class="font-bold">—</dd></div>
+      </dl>
+      <div class="-mx-7 my-6 border-t-2 border-dashed border-plum-600/30"></div>
+      <p id="oM" class="font-semibold text-ink-700">املئي النموذج لتظهر تفاصيل موعدك هنا.</p>
+      <a id="wa" href="#" class="mt-4 hidden h-13 items-center justify-center gap-2 rounded-2xl bg-[#1f8f4e] px-5 py-3.5 text-base font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#25a35a]"><i data-lucide="message-circle" class="h-5 w-5"></i>أرسلي التأكيد على واتساب</a>
+      <small class="mt-4 block text-xs text-ink-700/70">يصل الطلب إلى واتساب الصالون مباشرة بعد الضغط على الزر.</small>
+    </aside>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="relative border-t border-white/5 bg-ink-900 py-24 sm:py-32">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="flex flex-wrap items-end justify-between gap-6">
+      <div>
+        <span class="reveal text-sm font-bold text-rose-400">أعمالنا</span>
+        <h2 class="reveal d1 mt-3 text-4xl font-extrabold sm:text-5xl">من أعمالنا</h2>
+        <p class="reveal d2 mt-3 text-lg text-silver-400">لمحة من الإطلالات التي نصنعها كل يوم.</p>
+      </div>
+      <div class="reveal flex gap-3">
+        <button id="pv" type="button" aria-label="السابق" class="grid h-12 w-12 place-items-center rounded-full border border-gold-400/40 text-gold-300 transition hover:scale-105 hover:border-transparent hover:bg-gradient-to-br hover:from-rose-500 hover:to-plum-500 hover:text-white"><i data-lucide="chevron-right" class="h-5 w-5"></i></button>
+        <button id="nx" type="button" aria-label="التالي" class="grid h-12 w-12 place-items-center rounded-full border border-gold-400/40 text-gold-300 transition hover:scale-105 hover:border-transparent hover:bg-gradient-to-br hover:from-rose-500 hover:to-plum-500 hover:text-white"><i data-lucide="chevron-left" class="h-5 w-5"></i></button>
+      </div>
+    </div>
+    <div id="gal" tabindex="0" class="no-bar mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 outline-none"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="relative py-24 sm:py-32">
+  <div class="mx-auto grid max-w-7xl items-start gap-12 px-4 sm:px-6 lg:grid-cols-2">
+    <div>
+      <span class="reveal text-sm font-bold text-rose-400">تواصلي معنا</span>
+      <h2 class="reveal d1 mt-3 text-4xl font-extrabold sm:text-5xl">اتصلي بنا وزورينا</h2>
+      <div class="reveal d2 mt-8 overflow-hidden rounded-[1.5rem] border border-white/10 bg-ink-800/60">
+        <div class="flex items-center gap-2 border-b border-white/10 px-5 py-4 text-gold-300"><i data-lucide="calendar-clock" class="h-5 w-5"></i><b>ساعات الدوام</b></div>
+        <table class="w-full text-base" aria-label="ساعات الدوام"><tbody id="hrs"></tbody></table>
+      </div>
+      <div class="reveal d3 mt-6 grid gap-4 sm:grid-cols-2">
+        <a href="tel:0110000000" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-ink-800/60 p-5 transition hover:-translate-y-1 hover:border-rose-400/60 hover:shadow-glow"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-rose-500/15 text-rose-300 transition group-hover:bg-rose-500 group-hover:text-white"><i data-lucide="phone" class="h-5 w-5"></i></span><span><b class="block text-sm font-medium text-silver-400">هاتف الصالون</b><span class="text-lg font-bold" dir="ltr">011 000 0000</span></span></a>
+        <a href="https://wa.me/963900000000" target="_blank" rel="noopener" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-ink-800/60 p-5 transition hover:-translate-y-1 hover:border-rose-400/60 hover:shadow-glow"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-rose-500/15 text-rose-300 transition group-hover:bg-rose-500 group-hover:text-white"><i data-lucide="message-circle" class="h-5 w-5"></i></span><span><b class="block text-sm font-medium text-silver-400">واتساب</b><span class="text-lg font-bold" dir="ltr">0900 000 000</span></span></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-ink-800/60 p-5 transition hover:-translate-y-1 hover:border-rose-400/60 hover:shadow-glow"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-rose-500/15 text-rose-300 transition group-hover:bg-rose-500 group-hover:text-white"><i data-lucide="instagram" class="h-5 w-5"></i></span><span><b class="block text-sm font-medium text-silver-400">إنستغرام</b><span class="text-lg font-bold" dir="ltr">@yasmina.salon</span></span></a>
+        <div class="flex items-center gap-4 rounded-2xl border border-white/10 bg-ink-800/60 p-5"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gold-400/15 text-gold-300"><i data-lucide="map-pin" class="h-5 w-5"></i></span><span><b class="block text-sm font-medium text-silver-400">العنوان</b><span class="text-lg font-bold">دمشق، المزة، شارع الجلاء</span></span></div>
+      </div>
+    </div>
+    <div class="reveal overflow-hidden rounded-[2rem] border border-white/10 bg-ink-800 shadow-card lg:mt-20">
+      <iframe title="موقع الصالون على الخريطة" src="https://www.google.com/maps?q=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%B2%D8%A9%20%D8%AF%D9%85%D8%B4%D9%82&output=embed" class="h-[380px] w-full grayscale-[40%] invert-[90%] hue-rotate-180" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="flex flex-wrap items-center justify-between gap-3 px-6 py-4 text-silver-400">
+        <span class="flex items-center gap-2"><i data-lucide="navigation" class="h-4 w-4 text-rose-400"></i>المزة، شارع الجلاء</span>
+        <a href="https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B2%D8%A9%20%D8%AF%D9%85%D8%B4%D9%82" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 font-bold text-gold-300 transition hover:text-rose-300">افتحي على خرائط قوقل<i data-lucide="arrow-up-left" class="h-4 w-4"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-white/10 bg-ink-950 px-4 pb-28 pt-10 text-center text-sm text-silver-400">
+  <p class="font-display text-2xl font-bold text-gold-300">صالون ياسمينة</p>
+  <p class="mt-2">© صالون ياسمينة، دمشق</p>
+  <p class="mt-3 text-xs text-silver-400/70">الصور من Unsplash: Greg Trowman، Giorgio Trovato، Jenna Oslin، The Artist Studio، Chelson Tamares، Rosa Rafael، Lera Kogan، Bulbul Ahmed، Kartik Gada، Baylee Gramling، kimia kazemi</p>
+</footer>
+
+<a href="https://wa.me/963900000000" target="_blank" rel="noopener" aria-label="راسلينا على واتساب" class="fab fixed bottom-5 left-5 z-50 grid h-16 w-16 place-items-center rounded-full bg-[#25d366] text-white shadow-[0_14px_30px_-8px_rgba(0,0,0,.6)] transition hover:scale-110">
+  <svg viewBox="0 0 32 32" class="h-8 w-8" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script>
+{
+const WA = '963900000000';
+const IMG = id => `https://images.unsplash.com/photo-${id}?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=900&fit=crop`;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+
+const svc = [
+  { t: 'الشعر', icon: 'scissors', img: '1734111719430-fe4a3973f8af', alt: 'تصفيف شعر بفرشاة دائرية', d: 'قصّات وتسريحات وصبغات وعلاجات للشعر.', i: [['قص وتسريح','75,000'],['سشوار','40,000'],['صبغة كاملة','250,000'],['بروتين','400,000']] },
+  { t: 'المكياج', icon: 'brush', img: '1631549424057-403e75d68e2f', alt: 'إطلالة مكياج ووردة في الشعر', d: 'مكياج سهرة وعروس ورموش بلمسة تدوم.', i: [['مكياج سهرة','150,000'],['مكياج عروس','600,000'],['رموش','50,000']] },
+  { t: 'الأظافر', icon: 'hand', img: '1610992015762-45dca7fa3a85', alt: 'أظافر بطلاء وردي فاتح', d: 'مناكير وبديكير وجل بألوان ناعمة.', i: [['مناكير','35,000'],['بديكير','45,000'],['جل','90,000']] },
+  { t: 'البشرة والجسم', icon: 'droplets', img: '1570172619644-dfd03ed5d881', alt: 'جلسة قناع للعناية بالبشرة', d: 'تنظيف بشرة وحمام مغربي وحلاوة.', i: [['تنظيف بشرة','120,000'],['حمام مغربي','150,000'],['حلاوة','60,000']] }
+];
+
+$('svcCards').innerHTML = svc.map((g, k) => `
+  <article class="reveal d${k % 4} group relative overflow-hidden rounded-[1.75rem] border border-white/10 bg-ink-800 shadow-card transition duration-500 hover:-translate-y-2 hover:border-rose-400/50 hover:shadow-glow">
+    <div class="relative h-72 overflow-hidden">
+      <img src="${IMG(g.img)}" alt="${esc(g.alt)}" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-110">
+      <div class="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/30 to-transparent"></div>
+      <span class="absolute right-4 top-4 grid h-12 w-12 place-items-center rounded-2xl border border-white/20 glass text-gold-300 transition group-hover:rotate-6 group-hover:bg-rose-500 group-hover:text-white"><i data-lucide="${g.icon}" class="h-5 w-5"></i></span>
+    </div>
+    <div class="relative -mt-12 p-6">
+      <h3 class="text-2xl font-extrabold text-white">${esc(g.t)}</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-silver-400">${esc(g.d)}</p>
+      <p class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-rose-300">${g.i.length} خدمات <i data-lucide="arrow-left" class="h-4 w-4 transition group-hover:-translate-x-1"></i></p>
+    </div>
+  </article>`).join('');
+
+$('svcList').innerHTML = svc.map(g => `
+  <div>
+    <h3 class="mb-3 flex items-center gap-2 text-2xl font-extrabold text-rose-400"><i data-lucide="${g.icon}" class="h-5 w-5 text-gold-300"></i>${esc(g.t)}</h3>
+    <ul>${g.i.map(x => `<li class="flex items-baseline gap-3 rounded-xl px-2 py-2.5 transition hover:bg-white/5"><span class="font-semibold text-white">${esc(x[0])}</span><i class="dots flex-1 -translate-y-1"></i><span class="whitespace-nowrap font-bold text-gold-300">${esc(x[1])} ل.س</span></li>`).join('')}</ul>
+  </div>`).join('');
+
+const vals = [['gem','منتجات أصلية','صبغات وعلاجات من ماركات معروفة'],['shield-check','تعقيم كامل','بعد كل زبونة بدون استثناء'],['heart','قسم خاص','للمحجبات والعرائس']];
+$('vals').innerHTML = vals.map((v, k) => `<li class="reveal d${k + 1} rounded-2xl border border-white/10 bg-ink-800/60 p-5 transition hover:-translate-y-1 hover:border-gold-400/50"><span class="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-rose-500/25 to-plum-500/25 text-gold-300"><i data-lucide="${v[0]}" class="h-5 w-5"></i></span><b class="mt-3 block text-lg font-extrabold text-white">${v[1]}</b><span class="text-sm text-silver-400">${v[2]}</span></li>`).join('');
+
+const gal = [
+  ['تسريحة عروس','1631549424057-403e75d68e2f'],
+  ['صبغة أومبريه','1605980766335-d3a41c7332a1'],
+  ['مكياج سهرة','1610047614301-13c63f00c032'],
+  ['أظافر جل','1604902396830-aca29e19b067'],
+  ['بروتين وفرد','1560869713-bf165a9cfac1'],
+  ['تنظيف بشرة','1761718210089-ba3bb5ccb54f']
+];
+const g = $('gal');
+g.innerHTML = gal.map(x => `
+  <figure class="group relative m-0 w-[78%] shrink-0 snap-start overflow-hidden rounded-[1.75rem] border border-white/10 sm:w-[46%] lg:w-[31.5%]">
+    <img src="${IMG(x[1])}" alt="${esc(x[0])}" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-110">
+    <div class="absolute inset-0 bg-gradient-to-t from-ink-950/90 via-transparent to-transparent opacity-80 transition group-hover:opacity-100"></div>
+    <figcaption class="absolute bottom-5 right-5 flex items-center gap-2 text-xl font-extrabold text-white"><span class="h-2 w-2 rounded-full bg-rose-400"></span>${esc(x[0])}</figcaption>
+  </figure>`).join('');
+const step = d => { const it = g.firstElementChild; if (!it) return; g.scrollBy({ left: d * (it.offsetWidth + 20), behavior: 'smooth' }); };
+$('nx').onclick = () => step(-1);
+$('pv').onclick = () => step(1);
+g.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+
+const sv = $('sv'), hr = $('hr'), dy = $('dy');
+sv.innerHTML = svc.flatMap(x => x.i.map(i => `<option>${esc(i[0])}</option>`)).join('');
+let h = '';
+for (let k = 10; k < 21; k++) for (const m of ['00','30']) { const hh = k > 12 ? k - 12 : k, p = k < 12 ? 'صباحاً' : (k < 17 ? 'ظهراً' : 'مساءً'); h += `<option value="${k}:${m}">${hh}:${m} ${p}</option>`; }
+hr.innerHTML = h;
+const iso = x => `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`;
+const now = new Date(); dy.min = iso(now);
+const t = new Date(now); t.setDate(now.getDate() + 1); if (t.getDay() === 5) t.setDate(t.getDate() + 1); dy.value = iso(t);
+const days = ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+
+$('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const nm = $('nm').value.trim(), ph = $('ph').value.replace(/[\s-]/g, ''), er = $('er');
+  er.textContent = '';
+  if (nm.length < 2) { er.textContent = 'اكتبي الاسم من فضلك'; return; }
+  if (!/^(\+?963|0)?9\d{8}$/.test(ph)) { er.textContent = 'رقم الهاتف غير صحيح، مثال: 0933123456'; return; }
+  if (!dy.value) { er.textContent = 'اختاري اليوم'; return; }
+  const [y, mo, d] = dy.value.split('-').map(Number), day = new Date(y, mo - 1, d);
+  if (day.getDay() === 5) { er.textContent = 'الصالون عطلة يوم الجمعة، اختاري يوماً آخر'; return; }
+  const hs = hr.options[hr.selectedIndex].text, ds = `${days[day.getDay()]} ${d}/${mo}`;
+  $('oN').textContent = nm; $('oS').textContent = sv.value; $('oD').textContent = ds; $('oH').textContent = hs;
+  $('tkT').textContent = 'تم تسجيل طلبك';
+  $('oM').textContent = 'آخر خطوة: أرسلي التأكيد للصالون على واتساب.';
+  const msg = `مرحباً صالون ياسمينة، بدي احجز موعد:\nالاسم: ${nm}\nالخدمة: ${sv.value}\nاليوم: ${ds}\nالساعة: ${hs}\nرقمي: ${ph}`;
+  const wa = $('wa');
+  wa.href = `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`; wa.target = '_blank'; wa.rel = 'noopener';
+  wa.classList.remove('hidden'); wa.classList.add('flex');
+  const tk = $('ticket'); tk.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.03)' }, { transform: 'scale(1)' }], { duration: 500 });
+  if (matchMedia('(max-width:1023px)').matches) tk.scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
+
+const today = now.getDay(), order = [6,0,1,2,3,4,5];
+$('hrs').innerHTML = order.map(k => `<tr class="border-b border-white/5 last:border-0 ${k === today ? 'bg-rose-500/10' : ''}"><td class="px-5 py-3.5 ${k === today ? 'font-bold text-rose-300' : 'text-silver-300'}">${days[k]}${k === today ? ' (اليوم)' : ''}</td><td class="px-5 py-3.5 text-left font-bold ${k === 5 ? 'text-silver-400' : 'text-gold-300'}">${k === 5 ? 'عطلة' : '10 صباحاً - 9 مساءً'}</td></tr>`).join('');
+
+const menuBtn = $('menuBtn'), mm = $('mobileMenu');
+menuBtn.onclick = () => { const open = mm.classList.toggle('hidden') === false; menuBtn.setAttribute('aria-expanded', open); };
+mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.add('hidden'); menuBtn.setAttribute('aria-expanded', 'false'); }));
+const navInner = $('navInner');
+const onScroll = () => navInner.classList.toggle('shadow-card', scrollY > 20);
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+document.addEventListener('pointerdown', e => {
+  const b = e.target.closest('.btn-main'); if (!b) return;
+  const r = b.getBoundingClientRect(), dd = Math.max(r.width, r.height), s = document.createElement('span');
+  s.className = 'rip'; s.style.width = s.style.height = dd + 'px';
+  s.style.left = (e.clientX - r.left - dd / 2) + 'px'; s.style.top = (e.clientY - r.top - dd / 2) + 'px';
+  b.appendChild(s); setTimeout(() => s.remove(), 700);
+});
+
+const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('on'); io.unobserve(en.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+if (window.lucide) lucide.createIcons();
+}
+</script>
+</body>
+</html>
