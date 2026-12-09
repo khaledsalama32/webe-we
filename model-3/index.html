@@ -429,6 +429,18 @@ footer b{color:var(--gold2);font:700 24px Amiri,serif;display:block;margin-botto
     <form class="f reveal" id="bookForm" novalidate>
       <label>الاسم الكامل<input name="name" placeholder="مثال: ليان" required></label>
       <label>رقم الهاتف<input name="phone" placeholder="09xxxxxxxx" inputmode="tel" required></label>
+      <label>نوع الخدمة
+        <select name="service" required style="font:inherit;font-weight:600;padding:15px 18px;border:1px solid var(--line);border-radius:16px;background:rgba(11,8,32,.6);color:var(--text)">
+          <option value="">اختاري الخدمة</option>
+          <option>قص وتصفيف</option>
+          <option>صبغة وتلوين</option>
+          <option>عناية بالبشرة</option>
+          <option>مكياج المناسبات</option>
+          <option>علاج الشعر</option>
+          <option>مانيكير وبيديكير</option>
+          <option>تركيب أظافر</option>
+        </select>
+      </label>
       <div>
         <span class="lbl">اليوم</span>
         <div class="days" id="days"></div>
@@ -513,12 +525,14 @@ form.addEventListener('submit', e => {
   const fail = t => { msg.style.color = '#e8738f'; msg.textContent = t; };
   if (!name) return fail('أدخلي اسمكِ الكامل.');
   if (!/^09\d{8}$/.test(phone)) return fail('أدخلي رقماً سورياً صحيحاً يبدأ بـ 09.');
+  const service = d.get('service') || '';
+  if (!service) return fail('اختاري نوع الخدمة.');
   if (!chosenDay) return fail('اختاري يوماً للحجز.');
   if (!chosenTime) return fail('اختاري الساعة المناسبة.');
   msg.style.color = '#e9c77b';
   msg.textContent = 'شكراً ' + name + '، تم استلام طلبكِ ليوم ' + chosenDay + ' الساعة ' + chosenTime + '.';
   const wa = document.createElement('a');
-  wa.href = 'https://wa.me/963900000000?text=' + encodeURIComponent('مرحباً، أريد حجز موعد باسم ' + name + ' يوم ' + chosenDay + ' الساعة ' + chosenTime + '. رقمي ' + phone);
+  wa.href = 'https://wa.me/963900000000?text=' + encodeURIComponent('مرحباً، أريد حجز ' + service + ' باسم ' + name + ' يوم ' + chosenDay + ' الساعة ' + chosenTime + '. رقمي ' + phone);
   wa.target = '_blank'; wa.rel = 'noopener';
   wa.textContent = 'أكّدي الحجز عبر واتساب';
   wa.style.cssText = 'color:#25d366;text-decoration:underline;margin-inline-start:8px';
