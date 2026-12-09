@@ -1,368 +1,382 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" class="scroll-smooth">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ليانا بيوتي | موقع تجريبي</title>
+<title>ليانا بيوتي | صالون تجميل نسائي في دمشق</title>
+<meta name="description" content="ليانا بيوتي في دمشق: شعر، مكياج، أظافر، وعناية بالبشرة. قائمة الخدمات بالأسعار وحجز الموعد عبر واتساب.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Mirza:wght@700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans: ['Cairo', 'Tahoma', 'sans-serif'], display: ['Mirza', 'Cairo', 'serif'] },
+      colors: {
+        ink: { 950: '#07050b', 900: '#0d0914', 800: '#151020', 700: '#1f1730' },
+        plum: { 600: '#581c87', 500: '#a855f7', 400: '#d8b4fe' },
+        rose: { 500: '#f472b6', 400: '#f9a8d4', 300: '#fbcfe8', 100: '#fdf2f8' },
+        gold: { 500: '#e0b84a', 400: '#ecca6e', 300: '#ffe3a3' },
+        silver: { 300: '#dfe3ea', 400: '#c4c9d4' }
+      },
+      boxShadow: {
+        glow: '0 20px 50px -18px rgba(255,79,163,.65)',
+        card: '0 30px 60px -35px rgba(0,0,0,.9)'
+      }
+    }
+  }
+}
+</script>
 <style>
-:root{color-scheme:dark;
-  --night:#170a1e;--plum:#26102f;--violet:#4a1c5c;--line:#4d2a5c;
-  --gold:#e0b84a;--gold-l:#ffe3a3;--rose:#ff8fc4;--rose-d:#e0559b;--silver:#d8d0e3;
-  --ink:#fbf4ff;--soft:#d6bfdc;--card:#200d28}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--night);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Aref Ruqaa","Times New Roman",serif;line-height:1.2;margin:0;text-wrap:balance;font-weight:700}
-h2{font-size:clamp(34px,4.4vw,50px);color:var(--gold-l)}
-p{margin:0}
-.wrap{max-width:1200px;margin-inline:auto}
-.band{padding:clamp(56px,7vw,100px) max(5vw,18px)}
-.head{text-align:center;max-width:36em;margin:0 auto 40px}
-.head p{color:var(--soft);margin-top:12px}
-.orn{display:block;margin:0 auto 10px;width:120px;height:16px}
-.num{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
-.note{font-size:14px;color:var(--soft);text-align:center;margin-top:22px}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
-
-/* buttons with effects */
-.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 32px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;color:#fff;font:700 17px "IBM Plex Sans Arabic",sans-serif;
-  background:linear-gradient(120deg,var(--rose),var(--violet2),var(--rose));background-size:220% 100%;
-  box-shadow:0 14px 34px -12px color-mix(in srgb,var(--rose) 75%,transparent),0 0 0 1px rgba(255,255,255,.18) inset;
-  transition:background-position .6s ease,transform .25s ease,box-shadow .35s ease}
-.btn::before{content:"";position:absolute;top:0;left:-75%;width:50%;height:100%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .7s ease}
-.btn:hover{background-position:100% 0;transform:translateY(-3px) scale(1.02);box-shadow:0 20px 44px -12px color-mix(in srgb,var(--violet2) 85%,transparent),0 0 26px color-mix(in srgb,var(--rose) 55%,transparent),0 0 0 1px color-mix(in srgb,var(--gold-l) 60%,transparent) inset}
-.btn:hover::before{left:130%}
-.btn:active{transform:scale(.97)}
-.btn.glow{animation:breathe 3.2s ease-in-out infinite}
-@keyframes breathe{50%{box-shadow:0 14px 42px -6px color-mix(in srgb,var(--rose) 95%,transparent),0 0 0 1px rgba(255,255,255,.18) inset}}
-.btn.line{color:var(--gold-l);border:2px solid transparent;
-  background:linear-gradient(var(--night),var(--night)) padding-box,linear-gradient(120deg,var(--gold-l),var(--silver),var(--gold)) border-box;box-shadow:none}
-.btn.line:hover{color:#120d1c;background:linear-gradient(120deg,var(--gold-l),#fff,var(--gold)) padding-box,linear-gradient(120deg,var(--gold-l),var(--silver),var(--gold)) border-box;box-shadow:0 16px 36px -14px color-mix(in srgb,var(--gold) 80%,transparent)}
-.rip{position:absolute;border-radius:50%;transform:scale(0);background:rgba(255,255,255,.5);animation:rip .65s ease-out;pointer-events:none}
-@keyframes rip{to{transform:scale(4);opacity:0}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-
-.demo{background:linear-gradient(90deg,var(--silver),var(--gold-l),#ffd1e6,var(--silver));color:#120d1c;text-align:center;font-size:14px;padding:8px 16px;font-weight:700}
-nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--night) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;padding:10px max(5vw,18px)}
-.logo{font:700 27px "Aref Ruqaa",serif;color:var(--gold-l);text-decoration:none;margin-inline-end:auto;display:flex;align-items:center;gap:10px}
-.logo svg{width:34px;height:34px}
-.links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
-.links a{color:var(--soft);text-decoration:none;font-weight:500;padding:8px 0;position:relative;transition:color .25s}
-.links a:not(.bk)::after{content:"";position:absolute;bottom:2px;right:0;width:0;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--gold),var(--rose),var(--violet2));transition:width .3s}
-.links a:hover{color:var(--ink)}.links a:hover::after{width:100%}
-.links a.bk{color:#fff;padding:8px 20px;min-height:0}
-@media(max-width:720px){.links{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:18px}.links a{flex:none}}
-
-.hero{position:relative;text-align:center;background:radial-gradient(ellipse at 50% 0%,#55205f 0%,var(--night) 65%);padding:clamp(40px,6vw,76px) max(5vw,18px) 0}
-.hero h1{font-size:clamp(44px,7vw,86px);color:var(--ink)}
-.hero h1 em{font-style:normal;background:linear-gradient(110deg,#ffd1e6,var(--rose) 35%,var(--violet2) 65%,var(--gold-l));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+/* VOICE: فخم، ليلي، نسائي واثق
+   IDEA: سهرة في صالون أنيق: صور حقيقية دافئة فوق ليل أسود بنفسجي
+   PICTURE: صورة واجهة كاملة لصالون بمرايا دائرية، وبطاقات خدمات مصوّرة
+   COLOUR and TYPE: أسود عميق، وردي، زهري خفيف، بنفسجي، ذهبي وفضي؛ Amiri للاسم وCairo لكل النصوص
+   LAYOUT: واجهة بعرض الشاشة، من نحن بصورة وقيم، خدمات مصوّرة ثم قائمة أسعار، حجز مع تذكرة، معرض أفقي، دوام وخريطة */
+body{background:#07050b;color:#f6f0fb;overflow-x:clip}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.on{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.glass{background:rgba(13,9,20,.62);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%)}
+.grad-text{background:linear-gradient(110deg,#ffe4f1 0%,#ff7ab9 35%,#a46bf5 65%,#f5dc8a 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
 @keyframes shine{to{background-position:200% center}}
-.hero .lead{font-size:19px;color:var(--soft);max-width:34em;margin:16px auto 26px}
-.cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
-.scene{display:block;width:100%;max-width:1200px;margin:34px auto 0;height:auto;min-height:220px}
-.tw{animation:tw 3.2s ease-in-out infinite alternate}
-@keyframes tw{from{opacity:.25}to{opacity:1}}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1200px;margin:0 auto;border-top:1px solid var(--line);background:var(--plum)}
-.facts div{padding:18px 12px;text-align:center;color:var(--soft);font-size:14px}
-.facts div+div{border-inline-start:1px solid var(--line)}
-.facts b{display:block;font:700 24px "Aref Ruqaa",serif;color:var(--gold-l)}
-
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
-.about h2{margin-bottom:16px}
-.about p{color:var(--soft);margin-bottom:14px}
-.about .big{font:400 clamp(24px,2.6vw,30px)/1.5 "Aref Ruqaa",serif;color:var(--ink)}
-.vals{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.vals li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 18px;transition:transform .3s,border-color .3s}
-.vals li:hover{transform:translateX(-6px);border-color:var(--rose)}
-.vals svg{width:56px;height:56px}
-.vals b{display:block;font:700 21px "Aref Ruqaa",serif;color:var(--gold-l)}
-.vals span{color:var(--soft);font-size:15px}
-@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
-
-.menu{background:linear-gradient(180deg,var(--plum),var(--night))}
-.card{max-width:1040px;margin:0 auto;background:var(--card);border:1px solid var(--gold);border-radius:28px;padding:clamp(22px,4vw,50px);position:relative;box-shadow:0 40px 80px -40px #000}
-.card::before{content:"";position:absolute;inset:10px;border:1px solid color-mix(in srgb,var(--silver) 40%,transparent);border-radius:20px;pointer-events:none}
-.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 56px;position:relative}
-.grp h3{font-size:28px;color:var(--rose);margin-bottom:6px}
-.grp ul{list-style:none;margin:0;padding:0}
-.grp li{display:flex;align-items:baseline;gap:8px;padding:8px 0}
-.grp li i{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-5px)}
-.grp li span:last-child{color:var(--gold-l);font-weight:700;white-space:nowrap}
-@media(max-width:700px){.cols{grid-template-columns:minmax(0,1fr)}}
-
-.book .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:start}
-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-label{display:grid;gap:6px;color:var(--soft);font-size:15px;font-weight:500}
-label.full{grid-column:1/-1}
-input,select{font:16px "IBM Plex Sans Arabic",sans-serif;min-height:52px;padding:0 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--plum);color:var(--ink);width:100%;transition:border-color .2s,box-shadow .2s}
-input:focus,select:focus{border-color:var(--violet2);box-shadow:0 0 0 4px color-mix(in srgb,var(--violet2) 25%,transparent);outline:none}
-input[type=tel]{direction:ltr;text-align:right}
-.err{grid-column:1/-1;color:#ff9db5;font-size:15px;min-height:1.2em}
-.tk{background:linear-gradient(160deg,#fff0f7,#ffe3a3);color:#2c1a3e;border-radius:24px;padding:26px;position:relative;box-shadow:0 30px 60px -30px #000}
-.tk::before,.tk::after{content:"";position:absolute;top:58%;width:26px;height:26px;border-radius:50%;background:var(--night)}
-.tk::before{inset-inline-start:-13px}.tk::after{inset-inline-end:-13px}
-.tk h3{font-size:28px;color:#4a2470}
-.tk dl{margin:16px 0 0;display:grid;gap:8px}
-.tk dl div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed rgba(74,36,112,.3);padding-bottom:6px}
-.tk dt{color:#6b4f80}.tk dd{margin:0;font-weight:700;text-align:end}
-.tk .cut{border-top:2px dashed rgba(74,36,112,.35);margin:22px -26px 16px}
-.tk .wa{display:none;margin-top:6px;width:100%;background:#1f8f4e}
-.tk small{display:block;color:#6b4f80;margin-top:10px;font-size:13px}
-@media(max-width:860px){.book .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
-
-.gal-top{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px;margin-bottom:24px}
-.gal-top .head{margin:0;text-align:start}
-.arw{display:flex;gap:10px}
-.arw button{width:50px;height:50px;border-radius:50%;border:1px solid var(--gold);background:var(--plum);color:var(--gold-l);font-size:24px;cursor:pointer;transition:all .25s}
-.arw button:hover{background:linear-gradient(120deg,var(--rose),var(--violet2));color:#fff;border-color:transparent;box-shadow:0 0 20px color-mix(in srgb,var(--rose) 60%,transparent);transform:scale(1.08)}
-.gal{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px}
-.ba{flex:0 0 clamp(260px,30vw,330px);scroll-snap-align:start;margin:0;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px;transition:border-color .3s,transform .3s}
-.ba:hover{border-color:var(--rose);transform:translateY(-4px)}
-.ba .fr{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden}
-.ba svg{position:absolute;inset:0;width:100%;height:100%}
-.ba .af{clip-path:inset(0 0 0 50%)}
-.ba .tag{position:absolute;top:10px;font-size:13px;font-weight:700;background:rgba(10,8,16,.75);padding:2px 10px;border-radius:999px}
-.ba .t1{inset-inline-end:10px}.ba .t2{inset-inline-start:10px;color:var(--gold-l)}
-.ba input{min-height:30px;padding:0;margin-top:10px;accent-color:var(--rose);background:none;border:0;box-shadow:none}
-.ba figcaption{font:700 20px "Aref Ruqaa",serif;color:var(--gold-l);padding:4px 4px 0}
-
-.visit{background:var(--plum)}
-.visit .wrap{display:grid;align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-table{width:100%;border-collapse:collapse;font-size:16px}
-td{padding:11px 4px;border-bottom:1px solid var(--line)}
-td:last-child{text-align:start;color:var(--gold-l);font-weight:700;white-space:nowrap}
-tr.now td{color:var(--rose)}
-tr.off td:last-child{color:var(--soft)}
-.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:12px;margin-top:22px}
-.ways a,.ways div{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;color:var(--ink);text-decoration:none;transition:border-color .25s,transform .25s,box-shadow .25s}
-.ways a:hover{border-color:var(--rose);transform:translateY(-3px);box-shadow:0 14px 30px -16px color-mix(in srgb,var(--rose) 80%,transparent)}
-.ways b{display:block;color:var(--soft);font-size:14px;font-weight:500}
-.ways span{font-weight:700;font-size:18px}
-.map{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden}
-.map svg{display:block;width:100%;height:auto}
-.map p{padding:14px 18px;color:var(--soft);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-.map a{color:var(--gold-l);font-weight:700}
-@media(max-width:860px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
-footer{text-align:center;padding:26px 16px 90px;font-size:14px;color:var(--soft)}
-.fab{position:fixed;bottom:18px;inset-inline-start:18px;z-index:10;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.6);transition:transform .25s}
-.fab::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:pulse 2s ease-out infinite}
+.btn-main{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(120deg,#ff4fa3,#7c3aed,#ff4fa3);background-size:220% 100%;transition:background-position .6s ease,transform .25s ease,box-shadow .35s ease}
+.btn-main::before{content:"";position:absolute;top:0;left:-75%;width:50%;height:100%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);transition:left .7s ease}
+.btn-main:hover{background-position:100% 0;transform:translateY(-3px);box-shadow:0 22px 46px -14px rgba(124,58,237,.8),0 0 28px rgba(255,79,163,.5)}
+.btn-main:hover::before{left:130%}
+.btn-main:active{transform:scale(.97)}
+.btn-line{border:2px solid transparent;background:linear-gradient(#0d0914,#0d0914) padding-box,linear-gradient(120deg,#f5dc8a,#dfe3ea,#d4af37) border-box;transition:all .3s ease}
+.btn-line:hover{color:#0d0914;background:linear-gradient(120deg,#f5dc8a,#fff,#d4af37) padding-box,linear-gradient(120deg,#f5dc8a,#dfe3ea,#d4af37) border-box;transform:translateY(-3px)}
+.rip{position:absolute;border-radius:50%;transform:scale(0);background:rgba(255,255,255,.45);animation:rip .65s ease-out;pointer-events:none}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+.dots{background-image:linear-gradient(to left,transparent,transparent);border-bottom:2px dotted rgba(196,201,212,.25)}
+.no-bar::-webkit-scrollbar{display:none}.no-bar{scrollbar-width:none}
+.fab::after{content:"";position:absolute;inset:0;border-radius:9999px;border:2px solid #25d366;animation:pulse 2s ease-out infinite}
 @keyframes pulse{to{transform:scale(1.4);opacity:0}}
-.fab:hover{transform:scale(1.08)}
-.fab svg{width:32px;height:32px}
-:root{--violet2:#a04de0}
+input[type=date]::-webkit-calendar-picker-indicator{filter:invert(1) opacity(.7)}
+select option{background:#151020;color:#f6f0fb}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
-<body>
-<nav><div class="wrap">
-<a class="logo" href="#top"><svg viewBox="0 0 34 34" aria-hidden="true"><g transform="translate(17 17)"><g fill="#ff8fc4"><path d="M0-3C5-12 12-7 0 5C-12-7-5-12 0-3Z"/><path d="M0-3C5-12 12-7 0 5C-12-7-5-12 0-3Z" transform="rotate(72)"/><path d="M0-3C5-12 12-7 0 5C-12-7-5-12 0-3Z" transform="rotate(144)"/><path d="M0-3C5-12 12-7 0 5C-12-7-5-12 0-3Z" transform="rotate(216)"/><path d="M0-3C5-12 12-7 0 5C-12-7-5-12 0-3Z" transform="rotate(288)"/></g><circle r="3.5" fill="#ffe3a3"/></g></svg>ليانا بيوتي</a>
-<div class="links"><a href="#about">من نحن</a><a href="#services">الخدمات</a><a href="#gallery">أعمالنا</a><a href="#contact">اتصلي بنا</a><a class="btn bk" href="#book">احجزي موعدك</a></div>
-</div></nav>
+<body class="font-sans antialiased">
 
-<header class="hero" id="top">
-<h1>جمالك يزهر <em>في ليانا بيوتي</em></h1>
-<p class="lead">من التسريحة للمكياج للأظافر، كل تفصيلة عنا معمولة بحب ودقة لتطلعي بأجمل إطلالة.</p>
-<div class="cta"><a class="btn glow" href="#book">احجزي موعدك الآن</a><a class="btn line" href="#services">شوفي الأسعار</a></div>
-<svg class="scene" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMax slice" role="img" aria-label="رسم لفناء دمشقي ليلاً فيه إيوان مقوّس ومرآة ونافورة وياسمين وفوانيس">
-<defs>
- <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#170a1e" stop-opacity="0"/><stop offset="1" stop-color="#2e1438"/></linearGradient>
- <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3a3"/><stop offset=".5" stop-color="#d8d0e3"/><stop offset="1" stop-color="#b08a2a"/></linearGradient>
- <radialGradient id="glow" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#ffd9e6"/><stop offset=".55" stop-color="#ff8fc4" stop-opacity=".55"/><stop offset="1" stop-color="#4a1c5c" stop-opacity="0"/></radialGradient>
- <radialGradient id="lamp" r=".5"><stop offset="0" stop-color="#ffe7a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient>
- <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8d0e3"/><stop offset="1" stop-color="#4a1c5c"/></linearGradient>
- <g id="fl"><g fill="#fff"><ellipse rx="4" ry="9" transform="translate(0,-7)"/><ellipse rx="4" ry="9" transform="rotate(72) translate(0,-7)"/><ellipse rx="4" ry="9" transform="rotate(144) translate(0,-7)"/><ellipse rx="4" ry="9" transform="rotate(216) translate(0,-7)"/><ellipse rx="4" ry="9" transform="rotate(288) translate(0,-7)"/></g><circle r="3" fill="#ffe3a3"/></g>
- <g id="lt"><line x1="0" y1="-60" x2="0" y2="0" stroke="#b08a2a" stroke-width="2"/><circle cy="22" r="46" fill="url(#lamp)"/><path d="M-12 0h24l6 14-6 22h-24l-6-22Z" fill="url(#gd)"/><path d="M-7 6h14l3 9-3 15h-14l-3-15Z" fill="#fff1c9"/></g>
- <pattern id="ablaq" width="20" height="36" patternUnits="userSpaceOnUse"><rect width="20" height="18" fill="#4a1c5c"/><rect y="18" width="20" height="18" fill="#2c1036"/></pattern>
- <pattern id="tile" width="60" height="30" patternUnits="userSpaceOnUse"><path d="M0 15 30 0 60 15 30 30Z" fill="#26102f" stroke="#4d2a5c"/></pattern>
-</defs>
-<rect width="1200" height="500" fill="url(#sky)"/>
-<g id="stars"></g>
-<path d="M1060 70a40 40 0 1 0 30 66 46 46 0 1 1-30-66Z" fill="#ffe3a3"/>
-<rect x="60" y="150" width="1080" height="300" fill="url(#ablaq)"/>
-<rect x="60" y="140" width="1080" height="14" fill="url(#gd)"/>
-<g fill="#170a1e">
- <path d="M140 450V300a90 90 0 0 1 180 0v150Z"/>
- <path d="M880 450V300a90 90 0 0 1 180 0v150Z"/>
- <path d="M420 450V290a180 180 0 0 1 360 0v160Z"/>
-</g>
-<g fill="none" stroke="url(#gd)" stroke-width="5">
- <path d="M140 450V300a90 90 0 0 1 180 0v150"/><path d="M880 450V300a90 90 0 0 1 180 0v150"/><path d="M420 450V290a180 180 0 0 1 360 0v160"/>
-</g>
-<ellipse cx="600" cy="300" rx="120" ry="140" fill="url(#glow)"/>
-<ellipse cx="600" cy="292" rx="72" ry="96" fill="none" stroke="url(#gd)" stroke-width="8"/>
-<ellipse cx="600" cy="292" rx="64" ry="88" fill="#f8dbe7" opacity=".35"/>
-<path d="M566 240q10-26 40-24" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/>
-<rect x="520" y="390" width="160" height="16" rx="6" fill="url(#gd)"/>
-<rect x="540" y="372" width="18" height="20" rx="4" fill="#ff8fc4"/><rect x="568" y="366" width="12" height="26" rx="4" fill="#ffe3a3"/><rect x="630" y="376" width="30" height="16" rx="6" fill="#fff" opacity=".85"/>
-<use href="#lt" x="230" y="290"/><use href="#lt" x="970" y="290"/>
-<rect y="450" width="1200" height="50" fill="url(#tile)"/>
-<ellipse cx="600" cy="470" rx="190" ry="26" fill="#170a1e"/>
-<path d="M430 462h340l-20 26H450Z" fill="url(#gd)"/>
-<ellipse cx="600" cy="462" rx="170" ry="18" fill="url(#water)"/>
-<path d="M600 456v-48M600 410q-30 10-44 44M600 410q30 10 44 44" stroke="#f1f3f7" stroke-width="3" fill="none" opacity=".7"/>
-<path d="M0 0q120 40 160 160q20 80 0 160M1200 0q-120 40-150 150q-30 80-6 170" stroke="#7a4a8a" stroke-width="7" fill="none" stroke-linecap="round"/>
-<g id="leaves"></g><g id="flowers"></g>
-</svg>
-<div class="facts">
- <div><b>10 - 9</b>يومياً عدا الجمعة</div>
- <div><b>أونلاين</b>احجزي موعدك بدقيقة</div>
- <div><b>دمشق</b>سوريا</div>
-</div>
+<!-- NAVBAR -->
+<header id="nav" class="fixed inset-x-0 top-0 z-50 transition-all duration-300">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div id="navInner" class="mt-3 flex items-center justify-between gap-4 rounded-2xl border border-white/10 glass px-4 py-3 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-rose-500 to-plum-500 shadow-glow"><i data-lucide="flower-2" class="h-5 w-5 text-white"></i></span>
+        <span class="font-display text-2xl font-bold text-gold-300">ليانا بيوتي</span>
+      </a>
+      <nav class="hidden items-center gap-7 text-[15px] font-semibold text-silver-300 lg:flex">
+        <a href="#about" class="transition hover:text-rose-300">من نحن</a>
+        <a href="#services" class="transition hover:text-rose-300">الخدمات</a>
+        <a href="#gallery" class="transition hover:text-rose-300">أعمالنا</a>
+        <a href="#contact" class="transition hover:text-rose-300">اتصلي بنا</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="#book" class="btn-main hidden rounded-full px-5 py-2.5 text-sm font-bold text-white sm:inline-flex">احجزي موعدك</a>
+        <button id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" class="grid h-11 w-11 place-items-center rounded-xl border border-white/10 text-silver-300 transition hover:border-rose-400 hover:text-rose-300 lg:hidden"><i data-lucide="menu" class="h-5 w-5"></i></button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="mt-2 hidden overflow-hidden rounded-2xl border border-white/10 glass lg:hidden">
+      <nav class="flex flex-col p-2 text-base font-semibold text-silver-300">
+        <a href="#about" class="rounded-xl px-4 py-3 transition hover:bg-white/5 hover:text-rose-300">من نحن</a>
+        <a href="#services" class="rounded-xl px-4 py-3 transition hover:bg-white/5 hover:text-rose-300">الخدمات</a>
+        <a href="#gallery" class="rounded-xl px-4 py-3 transition hover:bg-white/5 hover:text-rose-300">أعمالنا</a>
+        <a href="#contact" class="rounded-xl px-4 py-3 transition hover:bg-white/5 hover:text-rose-300">اتصلي بنا</a>
+        <a href="#book" class="btn-main m-2 rounded-xl px-4 py-3 text-center font-bold text-white">احجزي موعدك</a>
+      </nav>
+    </div>
+  </div>
 </header>
 
-<section class="about band" id="about"><div class="wrap">
-<div>
-<h2>من نحن</h2>
-<p class="big">في ليانا بيوتي نؤمن إن كل وحدة بتستاهل تطلع بأجمل نسخة منها.</p>
-<p>نهتم بكل تفصيلة: من استشارة اللون المناسب لبشرتك، إلى تسريحة المناسبة التي تبقى ثابتة حتى آخر السهرة.</p>
-<p>هنا تكتب صاحبة الصالون قصتها وما يميّز شغلها، ونضيف الكلام الذي تحبونه.</p>
-</div>
-<ul class="vals" id="vals"></ul>
-</div></section>
+<!-- HERO -->
+<section id="top" class="relative isolate overflow-hidden pb-16 pt-32 sm:pb-24">
+  <div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_left,rgba(124,58,237,.28),transparent_55%),radial-gradient(ellipse_at_bottom_right,rgba(255,79,163,.22),transparent_55%)]"></div>
+  <div class="mx-auto grid w-full max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.1fr_.9fr]">
+    <div>
+      <span class="reveal inline-flex items-center gap-2 rounded-full border border-gold-400/30 bg-gold-400/10 px-4 py-1.5 text-sm font-semibold text-gold-300"><i data-lucide="sparkles" class="h-4 w-4"></i>صالون تجميل نسائي في دمشق</span>
+      <h1 class="reveal d1 mt-6 text-4xl font-black leading-[1.25] sm:text-5xl lg:text-6xl">جمالك يزهر<br><span class="grad-text font-display">في ليانا بيوتي</span></h1>
+      <p class="reveal d2 mt-6 max-w-xl text-base leading-relaxed text-silver-300 sm:text-lg">من التسريحة للمكياج للأظافر، كل تفصيلة عنا معمولة بحب ودقة لتطلعي بأجمل إطلالة.</p>
+      <div class="reveal d3 mt-9 flex flex-wrap gap-3">
+        <a href="#book" class="btn-main inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-bold text-white shadow-glow"><i data-lucide="calendar-heart" class="h-5 w-5"></i>احجزي موعدك الآن</a>
+        <a href="#services" class="btn-line inline-flex items-center gap-2 rounded-full px-8 py-4 text-base font-bold text-gold-300"><i data-lucide="sparkles" class="h-5 w-5"></i>شوفي الأسعار</a>
+      </div>
+      <div class="reveal mt-14 grid max-w-3xl grid-cols-3 overflow-hidden rounded-2xl border border-white/10 glass">
+      <div class="p-4 text-center sm:p-6"><i data-lucide="clock-3" class="mx-auto mb-2 h-5 w-5 text-rose-400"></i><b class="block text-xl font-extrabold text-gold-300 sm:text-2xl">10 - 9</b><span class="text-xs text-silver-400 sm:text-sm">يومياً عدا الجمعة</span></div>
+      <div class="border-x border-white/10 p-4 text-center sm:p-6"><i data-lucide="smartphone" class="mx-auto mb-2 h-5 w-5 text-rose-400"></i><b class="block text-xl font-extrabold text-gold-300 sm:text-2xl">أونلاين</b><span class="text-xs text-silver-400 sm:text-sm">احجزي موعدك بدقيقة</span></div>
+      <div class="p-4 text-center sm:p-6"><i data-lucide="map-pin" class="mx-auto mb-2 h-5 w-5 text-rose-400"></i><b class="block text-lg font-extrabold text-gold-300 sm:text-xl">دمشق</b><span class="text-xs text-silver-400 sm:text-sm">دمشق</span></div>
+    </div>
+    </div>
+    <div class="reveal relative mx-auto w-full max-w-md">
+      <div class="absolute -inset-5 -z-10 rounded-t-full rounded-b-[2.5rem] bg-gradient-to-br from-rose-500/40 via-plum-500/30 to-gold-500/30 blur-2xl"></div>
+      <div class="overflow-hidden rounded-t-full rounded-b-[2.5rem] border-2 border-gold-400/40 shadow-card">
+        <img src="https://images.unsplash.com/photo-1631549424057-403e75d68e2f?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=2000&fit=crop" alt="" class="aspect-[4/5] w-full object-cover transition duration-700 hover:scale-105" fetchpriority="high">
+      </div>
+      <span class="glass absolute -bottom-5 right-6 inline-flex items-center gap-2 rounded-2xl border border-white/10 px-5 py-3 text-sm font-bold text-white shadow-card"><i data-lucide="sparkles" class="h-4 w-4 text-gold-300"></i>ليانا بيوتي</span>
+    </div>
+  </div>
+</section>
 
-<section class="menu band" id="services"><div class="wrap">
-<div class="head"><svg class="orn" viewBox="0 0 120 16" aria-hidden="true"><path d="M0 8h46M74 8h46" stroke="#e0b84a"/><path d="M60 0l8 8-8 8-8-8Z" fill="#ff8fc4"/></svg><h2>قائمة الخدمات</h2><p>الأسعار واضحة من البداية، واختاري ما يناسبك.</p></div>
-<div class="card"><div class="cols" id="svc"></div></div>
-<p class="note">الأسعار أمثلة توضيحية بالليرة السورية، ويحدّدها الصالون.</p>
-</div></section>
+<!-- ABOUT -->
+<section id="about" class="relative py-24 sm:py-32">
+  <div class="mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-2 lg:gap-20">
+    <div class="reveal relative order-2 lg:order-1">
+      <div class="absolute -inset-4 -z-10 rounded-[2.5rem] bg-gradient-to-br from-rose-500/30 via-plum-500/20 to-gold-500/20 blur-2xl"></div>
+      <div class="overflow-hidden rounded-[2rem] border border-white/10 shadow-card">
+        <img src="https://images.unsplash.com/photo-1746723378067-83a345ff3160?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1200&fit=crop" alt="داخل الصالون" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 hover:scale-105">
+      </div>
+      <div class="glass absolute -bottom-6 left-6 flex items-center gap-3 rounded-2xl border border-white/10 px-5 py-4 shadow-card">
+        <span class="grid h-11 w-11 place-items-center rounded-full bg-gold-400/15"><i data-lucide="calendar-heart" class="h-5 w-5 text-gold-300"></i></span>
+        <div><b class="block text-lg font-extrabold text-white">حجز سهل</b><span class="text-sm text-silver-400">وتأكيد على واتساب</span></div>
+      </div>
+    </div>
+    <div class="order-1 lg:order-2">
+      <span class="reveal text-sm font-bold text-rose-400">من نحن</span>
+      <h2 class="reveal d1 mt-3 text-2xl font-extrabold leading-snug sm:text-3xl lg:text-4xl">مكانكِ الهادئ<br><span class="text-gold-300">للجمال والدلال</span></h2>
+      <p class="reveal d2 mt-6 font-display text-xl leading-relaxed text-white sm:text-2xl">في ليانا بيوتي نؤمن إن كل وحدة بتستاهل تطلع بأجمل نسخة منها.</p>
+      <p class="reveal d2 mt-4 text-lg leading-relaxed text-silver-400">نهتم بكل تفصيلة: من استشارة اللون المناسب لبشرتك، إلى تسريحة المناسبة التي تبقى ثابتة حتى آخر السهرة.</p>
+      <p class="reveal d3 mt-3 text-lg leading-relaxed text-silver-400">هنا تكتب صاحبة الصالون قصتها وما يميّز شغلها، ونضيف الكلام الذي تحبونه.</p>
+      <ul class="mt-9 grid gap-4 sm:grid-cols-3" id="vals"></ul>
+    </div>
+  </div>
+</section>
 
-<section class="book band" id="book"><div class="wrap">
-<div>
-<div class="head" style="text-align:start;margin:0 0 26px"><h2>احجزي موعدك</h2><p>اختاري الخدمة واليوم والساعة، وأرسلي التأكيد للصالون على واتساب بضغطة واحدة.</p></div>
-<form id="f" novalidate>
-<label class="full">الاسم<input id="nm" autocomplete="name" placeholder="مثلاً: رنا"></label>
-<label class="full">رقم الهاتف<input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx"></label>
-<label>الخدمة<select id="sv"></select></label>
-<label>اليوم<input id="dy" type="date"></label>
-<label class="full">الساعة<select id="hr"></select></label>
-<div class="err" id="er" role="alert"></div>
-<button class="btn" type="submit" style="grid-column:1/-1">تأكيد الحجز</button>
-</form>
-</div>
-<aside class="tk" aria-live="polite">
-<h3 id="tkT">تذكرة موعدك</h3>
-<dl>
- <div><dt>الاسم</dt><dd id="oN">—</dd></div>
- <div><dt>الخدمة</dt><dd id="oS">—</dd></div>
- <div><dt>اليوم</dt><dd id="oD">—</dd></div>
- <div><dt>الساعة</dt><dd id="oH">—</dd></div>
-</dl>
-<div class="cut"></div>
-<p id="oM">املئي النموذج لتظهر تفاصيل موعدك هنا.</p>
-<a class="btn wa" id="wa" href="#">أرسلي التأكيد على واتساب</a>
-<small>في هذا النموذج التجريبي لا يُحفظ الطلب.</small>
-</aside>
-</div></section>
+<!-- SERVICES -->
+<section id="services" class="relative border-y border-white/5 bg-gradient-to-b from-ink-900 to-ink-950 py-24 sm:py-32">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="mx-auto max-w-2xl text-center">
+      <span class="reveal text-sm font-bold text-rose-400">الخدمات</span>
+      <h2 class="reveal d1 mt-3 text-2xl font-extrabold leading-snug sm:text-3xl lg:text-4xl">قائمة الخدمات</h2>
+      <p class="reveal d2 mt-4 text-lg text-silver-400">الأسعار واضحة من البداية، واختاري ما يناسبك.</p>
+    </div>
+    <div id="svcCards" class="mt-14 grid gap-6 sm:grid-cols-2"></div>
+    <div class="reveal relative mx-auto mt-16 max-w-5xl overflow-hidden rounded-[2rem] border border-gold-400/30 bg-ink-800/70 p-6 shadow-card sm:p-12">
+      <div class="pointer-events-none absolute inset-3 rounded-[1.5rem] border border-silver-400/15"></div>
+      <div class="pointer-events-none absolute -left-20 -top-20 h-64 w-64 rounded-full bg-rose-500/15 blur-3xl"></div>
+      <div id="svcList" class="relative grid gap-x-14 gap-y-10 md:grid-cols-2"></div>
+    </div>
+    <p class="mt-6 text-center text-sm text-silver-400">الأسعار أمثلة توضيحية بالليرة السورية، ويحدّدها الصالون.</p>
+  </div>
+</section>
 
-<section class="band" id="gallery"><div class="wrap">
-<div class="gal-top"><div class="head"><h2>من أعمالنا: قبل وبعد</h2><p>اسحبي المؤشر تحت كل صورة لتشوفي الفرق.</p></div>
-<div class="arw"><button type="button" id="pv" aria-label="السابق">›</button><button type="button" id="nx" aria-label="التالي">‹</button></div></div>
-<div class="gal" id="gal" tabindex="0"></div>
-<p class="note">رسوم توضيحية، وتُستبدل بصور حقيقية من شغل الصالون.</p>
-</div></section>
+<!-- BOOKING -->
+<section id="book" class="relative py-24 sm:py-32">
+  <div class="absolute right-0 top-1/3 -z-10 h-80 w-80 rounded-full bg-plum-500/20 blur-[120px]"></div>
+  <div class="mx-auto grid max-w-7xl items-start gap-10 px-4 sm:px-6 lg:grid-cols-[1.15fr_.85fr] lg:gap-14">
+    <div>
+      <span class="reveal text-sm font-bold text-rose-400">الحجز</span>
+      <h2 class="reveal d1 mt-3 text-2xl font-extrabold leading-snug sm:text-3xl lg:text-4xl">احجزي موعدك</h2>
+      <p class="reveal d2 mt-4 text-lg text-silver-400">اختاري الخدمة واليوم والساعة، وأرسلي التأكيد للصالون على واتساب بضغطة واحدة.</p>
+      <form id="f" novalidate class="reveal d3 mt-9 grid gap-5 rounded-[2rem] border border-white/10 bg-ink-800/60 p-6 shadow-card sm:grid-cols-2 sm:p-9">
+        <label class="grid gap-2 text-sm font-semibold text-silver-300 sm:col-span-2">الاسم
+          <span class="relative"><i data-lucide="user-round" class="pointer-events-none absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-silver-400"></i>
+          <input id="nm" autocomplete="name" placeholder="مثلاً: رنا" class="h-14 w-full rounded-2xl border border-white/10 bg-ink-950/70 pr-12 pl-4 text-base text-white placeholder:text-silver-400/60 outline-none transition focus:border-rose-400 focus:ring-4 focus:ring-rose-500/20"></span></label>
+        <label class="grid gap-2 text-sm font-semibold text-silver-300 sm:col-span-2">رقم الهاتف
+          <span class="relative"><i data-lucide="phone" class="pointer-events-none absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-silver-400"></i>
+          <input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx" dir="ltr" class="h-14 w-full rounded-2xl border border-white/10 bg-ink-950/70 pr-12 pl-4 text-right text-base text-white placeholder:text-silver-400/60 outline-none transition focus:border-rose-400 focus:ring-4 focus:ring-rose-500/20"></span></label>
+        <label class="grid gap-2 text-sm font-semibold text-silver-300">الخدمة
+          <select id="sv" class="h-14 w-full rounded-2xl border border-white/10 bg-ink-950/70 px-4 text-base text-white outline-none transition focus:border-rose-400 focus:ring-4 focus:ring-rose-500/20"></select></label>
+        <label class="grid gap-2 text-sm font-semibold text-silver-300">اليوم
+          <input id="dy" type="date" class="h-14 w-full rounded-2xl border border-white/10 bg-ink-950/70 px-4 text-base text-white outline-none transition focus:border-rose-400 focus:ring-4 focus:ring-rose-500/20"></label>
+        <label class="grid gap-2 text-sm font-semibold text-silver-300 sm:col-span-2">الساعة
+          <select id="hr" class="h-14 w-full rounded-2xl border border-white/10 bg-ink-950/70 px-4 text-base text-white outline-none transition focus:border-rose-400 focus:ring-4 focus:ring-rose-500/20"></select></label>
+        <p id="er" role="alert" class="min-h-[1.25rem] text-sm font-semibold text-rose-300 sm:col-span-2"></p>
+        <button type="submit" class="btn-main inline-flex h-14 items-center justify-center gap-2 rounded-2xl text-lg font-bold text-white shadow-glow sm:col-span-2"><i data-lucide="check-circle-2" class="h-5 w-5"></i>تأكيد الحجز</button>
+      </form>
+    </div>
 
-<section class="visit band" id="contact"><div class="wrap">
-<div>
-<h2>اتصلي بنا وزورينا</h2>
-<table aria-label="ساعات الدوام"><tbody id="hrs"></tbody></table>
-<div class="ways">
- <a href="tel:+963939460460"><b>هاتف الصالون</b><span class="num">+963 939 460 460</span></a>
- <a href="https://wa.me/963939460460" target="_blank" rel="noopener"><b>واتساب</b><span class="num">+963 939 460 460</span></a>
- <a href="https://www.google.com/maps/search/?api=1&query=Salon%20layana%20beauty%20%D8%AF%D9%85%D8%B4%D9%82" target="_blank" rel="noopener"><b>موقعنا على الخريطة</b><span>خرائط Google</span></a>
- <div><b>العنوان</b><span>دمشق</span></div>
-</div>
-<p class="note" style="text-align:start">ساعات الدوام مثال توضيحي ويحدّدها الصالون.</p>
-</div>
-<div class="map">
-<svg viewBox="0 0 500 340" role="img" aria-label="خريطة توضيحية لموقع الصالون">
-<rect width="500" height="340" fill="#26102f"/>
-<g stroke="#4d2a5c" stroke-width="14" fill="none" stroke-linecap="round"><path d="M-10 230 510 170"/><path d="M140 -10 210 350"/><path d="M360 -10 330 350"/><path d="M-10 80Q200 110 510 60"/></g>
-<g stroke="#4a1c5c" stroke-width="22" fill="none"><path d="M-10 290Q240 250 510 280"/></g>
-<rect x="40" y="110" width="80" height="70" rx="10" fill="#a04de0" opacity=".45"/>
-<g transform="translate(270 196)"><ellipse cy="40" rx="20" ry="6" fill="#000" opacity=".35"/><path d="M0 38C-26 8-26-26 0-26S26 8 0 38Z" fill="#ff8fc4"/><circle cy="-4" r="9" fill="#170a1e"/></g>
-</svg>
-<p><span>خريطة توضيحية</span><a href="https://www.google.com/maps/search/?api=1&query=Salon%20layana%20beauty%20%D8%AF%D9%85%D8%B4%D9%82" target="_blank" rel="noopener">افتحي على خرائط Google</a></p>
-</div>
-</div></section>
-<footer>© ليانا بيوتي، دمشق · موقع تجريبي</footer>
+    <aside id="ticket" aria-live="polite" class="reveal relative mt-2 rounded-[2rem] bg-gradient-to-br from-rose-100 via-white to-gold-300/70 p-7 text-ink-900 shadow-card lg:sticky lg:top-28 lg:mt-24">
+      <span class="absolute -right-4 top-[58%] h-8 w-8 rounded-full bg-ink-950"></span>
+      <span class="absolute -left-4 top-[58%] h-8 w-8 rounded-full bg-ink-950"></span>
+      <div class="flex items-center gap-3">
+        <span class="grid h-12 w-12 place-items-center rounded-2xl bg-ink-900 text-gold-300"><i data-lucide="ticket" class="h-6 w-6"></i></span>
+        <h3 id="tkT" class="text-xl font-extrabold text-plum-600">تذكرة موعدك</h3>
+      </div>
+      <dl class="mt-6 grid gap-3 text-base">
+        <div class="flex justify-between gap-3 border-b border-dashed border-plum-600/25 pb-2"><dt class="text-ink-700/70">الاسم</dt><dd id="oN" class="font-bold">—</dd></div>
+        <div class="flex justify-between gap-3 border-b border-dashed border-plum-600/25 pb-2"><dt class="text-ink-700/70">الخدمة</dt><dd id="oS" class="font-bold">—</dd></div>
+        <div class="flex justify-between gap-3 border-b border-dashed border-plum-600/25 pb-2"><dt class="text-ink-700/70">اليوم</dt><dd id="oD" class="font-bold">—</dd></div>
+        <div class="flex justify-between gap-3 border-b border-dashed border-plum-600/25 pb-2"><dt class="text-ink-700/70">الساعة</dt><dd id="oH" class="font-bold">—</dd></div>
+      </dl>
+      <div class="-mx-7 my-6 border-t-2 border-dashed border-plum-600/30"></div>
+      <p id="oM" class="font-semibold text-ink-700">املئي النموذج لتظهر تفاصيل موعدك هنا.</p>
+      <a id="wa" href="#" class="mt-4 hidden h-13 items-center justify-center gap-2 rounded-2xl bg-[#1f8f4e] px-5 py-3.5 text-base font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#25a35a]"><i data-lucide="message-circle" class="h-5 w-5"></i>أرسلي التأكيد على واتساب</a>
+      <small class="mt-4 block text-xs text-ink-700/70">يصل الطلب إلى واتساب الصالون مباشرة بعد الضغط على الزر.</small>
+    </aside>
+  </div>
+</section>
 
-<a class="fab" href="https://wa.me/963939460460" target="_blank" rel="noopener" aria-label="تواصلي مع الصالون"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg></a>
+<!-- GALLERY -->
+<section id="gallery" class="relative border-t border-white/5 bg-ink-900 py-24 sm:py-32">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="flex flex-wrap items-end justify-between gap-6">
+      <div>
+        <span class="reveal text-sm font-bold text-rose-400">أعمالنا</span>
+        <h2 class="reveal d1 mt-3 text-2xl font-extrabold leading-snug sm:text-3xl lg:text-4xl">من أعمالنا</h2>
+        <p class="reveal d2 mt-3 text-lg text-silver-400">لمحة من الإطلالات التي نصنعها كل يوم.</p>
+      </div>
+      <div class="reveal flex gap-3">
+        <button id="pv" type="button" aria-label="السابق" class="grid h-12 w-12 place-items-center rounded-full border border-gold-400/40 text-gold-300 transition hover:scale-105 hover:border-transparent hover:bg-gradient-to-br hover:from-rose-500 hover:to-plum-500 hover:text-white"><i data-lucide="chevron-right" class="h-5 w-5"></i></button>
+        <button id="nx" type="button" aria-label="التالي" class="grid h-12 w-12 place-items-center rounded-full border border-gold-400/40 text-gold-300 transition hover:scale-105 hover:border-transparent hover:bg-gradient-to-br hover:from-rose-500 hover:to-plum-500 hover:text-white"><i data-lucide="chevron-left" class="h-5 w-5"></i></button>
+      </div>
+    </div>
+    <div id="gal" tabindex="0" class="no-bar mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 outline-none"></div>
+  </div>
+</section>
 
+<!-- CONTACT -->
+<section id="contact" class="relative py-24 sm:py-32">
+  <div class="mx-auto grid max-w-7xl items-start gap-12 px-4 sm:px-6 lg:grid-cols-2">
+    <div>
+      <span class="reveal text-sm font-bold text-rose-400">تواصلي معنا</span>
+      <h2 class="reveal d1 mt-3 text-2xl font-extrabold leading-snug sm:text-3xl lg:text-4xl">اتصلي بنا وزورينا</h2>
+      <div class="reveal d2 mt-8 overflow-hidden rounded-[1.5rem] border border-white/10 bg-ink-800/60">
+        <div class="flex items-center gap-2 border-b border-white/10 px-5 py-4 text-gold-300"><i data-lucide="calendar-clock" class="h-5 w-5"></i><b>ساعات الدوام</b></div>
+        <table class="w-full text-base" aria-label="ساعات الدوام"><tbody id="hrs"></tbody></table>
+      </div>
+      <p class="mt-2 text-xs text-silver-400">ساعات الدوام مثال توضيحي، ويحدّدها الصالون.</p>
+      <div class="reveal d3 mt-6 grid gap-4 sm:grid-cols-2">
+        <a href="tel:+963939460460" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-ink-800/60 p-5 transition hover:-translate-y-1 hover:border-rose-400/60 hover:shadow-glow"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-rose-500/15 text-rose-300 transition group-hover:bg-rose-500 group-hover:text-white"><i data-lucide="phone" class="h-5 w-5"></i></span><span><b class="block text-sm font-medium text-silver-400">هاتف الصالون</b><span class="text-lg font-bold" dir="ltr">0939 460 460</span></span></a>
+        <a href="https://wa.me/963939460460" target="_blank" rel="noopener" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-ink-800/60 p-5 transition hover:-translate-y-1 hover:border-rose-400/60 hover:shadow-glow"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-rose-500/15 text-rose-300 transition group-hover:bg-rose-500 group-hover:text-white"><i data-lucide="message-circle" class="h-5 w-5"></i></span><span><b class="block text-sm font-medium text-silver-400">واتساب</b><span class="text-lg font-bold" dir="ltr">0939 460 460</span></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Salon%20layana%20beauty%20%D8%AF%D9%85%D8%B4%D9%82" target="_blank" rel="noopener" class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-ink-800/60 p-5 transition hover:-translate-y-1 hover:border-rose-400/60 hover:shadow-glow"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-rose-500/15 text-rose-300 transition group-hover:bg-rose-500 group-hover:text-white"><i data-lucide="map" class="h-5 w-5"></i></span><span><b class="block text-sm font-medium text-silver-400">موقعنا على الخريطة</b><span class="text-lg font-bold">خرائط Google</span></span></a>
+        <div class="flex items-center gap-4 rounded-2xl border border-white/10 bg-ink-800/60 p-5"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gold-400/15 text-gold-300"><i data-lucide="map-pin" class="h-5 w-5"></i></span><span><b class="block text-sm font-medium text-silver-400">العنوان</b><span class="text-lg font-bold">دمشق</span></span></div>
+      </div>
+    </div>
+    <div class="reveal overflow-hidden rounded-[2rem] border border-white/10 bg-ink-800 shadow-card lg:mt-20">
+      <iframe title="موقع الصالون على الخريطة" src="https://www.google.com/maps?q=Salon%20layana%20beauty%20%D8%AF%D9%85%D8%B4%D9%82&output=embed" class="h-[380px] w-full grayscale-[40%] invert-[90%] hue-rotate-180" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="flex flex-wrap items-center justify-between gap-3 px-6 py-4 text-silver-400">
+        <span class="flex items-center gap-2"><i data-lucide="navigation" class="h-4 w-4 text-rose-400"></i>دمشق</span>
+        <a href="https://www.google.com/maps/search/?api=1&query=Salon%20layana%20beauty%20%D8%AF%D9%85%D8%B4%D9%82" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 font-bold text-gold-300 transition hover:text-rose-300">افتحي على خرائط قوقل<i data-lucide="arrow-up-left" class="h-4 w-4"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-white/10 bg-ink-950 px-4 pb-28 pt-10 text-center text-sm text-silver-400">
+  <p class="font-display text-2xl font-bold text-gold-300">ليانا بيوتي</p>
+  <p class="mt-2">© ليانا بيوتي، دمشق</p>
+  <p class="mt-3 text-xs text-silver-400/70">الصور من Unsplash: The Artist Studio، SumUp، Baylee Gramling، Alok Verma، Chelson Tamares، engin akyurt، gurpreet singh، Dwi Agus Prasetiyo، KARTIK GADA، Daria Andriianova، kimia kazemi</p>
+</footer>
+
+<a href="https://wa.me/963939460460" target="_blank" rel="noopener" aria-label="راسلينا على واتساب" class="fab fixed bottom-5 left-5 z-50 grid h-16 w-16 place-items-center rounded-full bg-[#25d366] text-white shadow-[0_14px_30px_-8px_rgba(0,0,0,.6)] transition hover:scale-110">
+  <svg viewBox="0 0 32 32" class="h-8 w-8" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 <script>
 {
-const NAME="ليانا بيوتي",WA="963939460460",OFF=5;
-const n=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const $=id=>document.getElementById(id);
-const svc=[{"t": "الشعر", "i": [["قص وتسريح", "75,000"], ["سشوار", "40,000"], ["صبغة كاملة", "250,000"], ["بروتين", "400,000"]]}, {"t": "المكياج", "i": [["مكياج سهرة", "150,000"], ["مكياج عروس", "600,000"], ["رموش", "50,000"]]}, {"t": "الأظافر", "i": [["مناكير", "35,000"], ["بديكير", "45,000"], ["جل", "90,000"]]}, {"t": "البشرة والجسم", "i": [["تنظيف بشرة", "120,000"], ["حمام مغربي", "150,000"], ["حلاوة", "60,000"]]}];
-$('svc').innerHTML=svc.map(g=>`<div class="grp"><h3>${n(g.t)}</h3><ul>${g.i.map(x=>`<li><span>${n(x[0])}</span><i></i><span>${n(x[1])} ل.س</span></li>`).join('')}</ul></div>`).join('');
-const V='#4a1c5c',G='#e0b84a',R='#ff8fc4',K='#170a1e';
-const ic=[`<circle cx="28" cy="28" r="26" fill="${V}"/><path d="M20 18h16v6l-3 4v12H23V28l-3-4Z" fill="${G}"/><rect x="24" y="12" width="8" height="6" rx="2" fill="${R}"/>`,
-`<circle cx="28" cy="28" r="26" fill="${V}"/><path d="M28 12l13 6v9c0 9-6 15-13 17-7-2-13-8-13-17v-9Z" fill="${G}"/><path d="M22 28l5 5 8-9" stroke="${K}" stroke-width="3" fill="none"/>`,
-`<circle cx="28" cy="28" r="26" fill="${V}"/><circle cx="28" cy="28" r="14" fill="none" stroke="${G}" stroke-width="3"/><path d="M28 20v8l6 4" stroke="${R}" stroke-width="3" fill="none" stroke-linecap="round"/>`];
-const vals=[["منتجات موثوقة","صبغات وعلاجات من ماركات معروفة"],["أدوات معقّمة","بعد كل زبونة بدون استثناء"],["مواعيد مرتّبة","حجز سهل وتأكيد على واتساب"]];
-$('vals').innerHTML=vals.map((v,k)=>`<li><svg viewBox="0 0 56 56" aria-hidden="true">${ic[k]}</svg><div><b>${v[0]}</b><span>${v[1]}</span></div></li>`).join('');
+const WA = '963939460460';
+const IMG = id => `https://images.unsplash.com/photo-${id}?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=900&fit=crop`;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
 
-const sv=$('sv'),hr=$('hr'),dy=$('dy');
-sv.innerHTML=svc.flatMap(g=>g.i.map(x=>`<option>${n(x[0])}</option>`)).join('');
-let h='';for(let k=10;k<21;k++)for(const m of['00','30']){const hh=k>12?k-12:k,p=k<12?'صباحاً':(k<17?'ظهراً':'مساءً');h+=`<option value="${k}:${m}">${hh}:${m} ${p}</option>`}
-hr.innerHTML=h;
-const iso=x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`;
-const now=new Date();dy.min=iso(now);const t=new Date(now);t.setDate(now.getDate()+1);if(t.getDay()===OFF)t.setDate(t.getDate()+1);dy.value=iso(t);
-const days=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
-$('f').addEventListener('submit',e=>{
- e.preventDefault();
- const nm=$('nm').value.trim(),ph=$('ph').value.replace(/[\s-]/g,''),er=$('er');er.textContent='';
- if(nm.length<2){er.textContent='اكتبي الاسم من فضلك';return}
- if(!/^(\+?963|0)?9\d{8}$/.test(ph)){er.textContent='رقم الهاتف غير صحيح، مثال: 0933123456';return}
- if(!dy.value){er.textContent='اختاري اليوم';return}
- const [y,mo,d]=dy.value.split('-').map(Number),day=new Date(y,mo-1,d);
- if(day.getDay()===OFF){er.textContent=`الصالون عطلة يوم ${days[OFF]}، اختاري يوماً آخر`;return}
- const hs=hr.options[hr.selectedIndex].text,ds=`${days[day.getDay()]} ${d}/${mo}`;
- $('oN').textContent=nm;$('oS').textContent=sv.value;$('oD').textContent=ds;$('oH').textContent=hs;
- $('tkT').textContent='تم تسجيل طلبك';
- const msg=`مرحباً ${NAME}، بدي احجز موعد:\nالاسم: ${nm}\nالخدمة: ${sv.value}\nاليوم: ${ds}\nالساعة: ${hs}\nرقمي: ${ph}`;
- const wa=$('wa');
- if(WA){wa.href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;wa.target='_blank';wa.rel='noopener';$('oM').textContent='آخر خطوة: أرسلي التأكيد للصالون على واتساب.'}
- else{wa.href='tel:+963939460460';$('oM').textContent='آخر خطوة: اتصلي بالصالون لتأكيد الموعد.'}
- wa.style.display='flex';
- if(matchMedia('(max-width:860px)').matches)document.querySelector('.tk').scrollIntoView({behavior:'smooth',block:'center'});
+const svc = [
+  {"t": "الشعر", "icon": "scissors", "img": "1560869713-7d0a29430803", "alt": "تصفيف الشعر", "d": "قصّات وتسريحات وصبغات وعلاجات للشعر.", "i": [["قص وتسريح", "75,000"], ["سشوار", "40,000"], ["صبغة كاملة", "250,000"], ["بروتين", "400,000"]]},
+  {"t": "المكياج", "icon": "brush", "img": "1610173827043-9db50e0d8ef9", "alt": "إطلالة مكياج", "d": "مكياج سهرة وعروس ورموش بلمسة تدوم.", "i": [["مكياج سهرة", "150,000"], ["مكياج عروس", "600,000"], ["رموش", "50,000"]]},
+  {"t": "الأظافر", "icon": "hand", "img": "1610992015836-7c249d75782d", "alt": "أظافر بطلاء ناعم", "d": "مناكير وبديكير وجل بألوان ناعمة.", "i": [["مناكير", "35,000"], ["بديكير", "45,000"], ["جل", "90,000"]]},
+  {"t": "البشرة والجسم", "icon": "droplets", "img": "1616394584738-fc6e612e71b9", "alt": "جلسة عناية بالبشرة", "d": "تنظيف بشرة وحمام مغربي وحلاوة.", "i": [["تنظيف بشرة", "120,000"], ["حمام مغربي", "150,000"], ["حلاوة", "60,000"]]}
+];
+
+$('svcCards').innerHTML = svc.map((g, k) => `
+  <article class="reveal d${k % 4} group relative overflow-hidden rounded-[1.75rem] border border-white/10 bg-ink-800 shadow-card transition duration-500 hover:-translate-y-2 hover:border-rose-400/50 hover:shadow-glow">
+    <div class="relative h-72 overflow-hidden sm:h-80">
+      <img src="${IMG(g.img)}" alt="${esc(g.alt)}" loading="lazy" class="h-full w-full object-cover transition duration-700 group-hover:scale-110">
+      <div class="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/30 to-transparent"></div>
+      <span class="absolute right-4 top-4 grid h-12 w-12 place-items-center rounded-2xl border border-white/20 glass text-gold-300 transition group-hover:rotate-6 group-hover:bg-rose-500 group-hover:text-white"><i data-lucide="${g.icon}" class="h-5 w-5"></i></span>
+    </div>
+    <div class="relative -mt-12 p-6">
+      <h3 class="text-xl font-extrabold text-white">${esc(g.t)}</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-silver-400">${esc(g.d)}</p>
+      <p class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-rose-300">${g.i.length} خدمات <i data-lucide="arrow-left" class="h-4 w-4 transition group-hover:-translate-x-1"></i></p>
+    </div>
+  </article>`).join('');
+
+$('svcList').innerHTML = svc.map(g => `
+  <div>
+    <h3 class="mb-3 flex items-center gap-2 text-xl font-extrabold text-rose-400"><i data-lucide="${g.icon}" class="h-5 w-5 text-gold-300"></i>${esc(g.t)}</h3>
+    <ul>${g.i.map(x => `<li class="flex items-baseline gap-3 rounded-xl px-2 py-2.5 transition hover:bg-white/5"><span class="font-semibold text-white">${esc(x[0])}</span><i class="dots flex-1 -translate-y-1"></i><span class="whitespace-nowrap font-bold text-gold-300">${esc(x[1])} ل.س</span></li>`).join('')}</ul>
+  </div>`).join('');
+
+const vals = [['gem','منتجات موثوقة','صبغات وعلاجات من ماركات معروفة'],['shield-check','أدوات معقّمة','بعد كل زبونة بدون استثناء'],['calendar-check','مواعيد مرتّبة','حجز سهل وتأكيد على واتساب']];
+$('vals').innerHTML = vals.map((v, k) => `<li class="reveal d${k + 1} rounded-2xl border border-white/10 bg-ink-800/60 p-5 transition hover:-translate-y-1 hover:border-gold-400/50"><span class="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-rose-500/25 to-plum-500/25 text-gold-300"><i data-lucide="${v[0]}" class="h-5 w-5"></i></span><b class="mt-3 block text-lg font-extrabold text-white">${v[1]}</b><span class="text-sm text-silver-400">${v[2]}</span></li>`).join('');
+
+const gal = [
+  ['تسريحة سهرة','1684868268327-7e5590bcfbd6'],
+  ['صبغة أومبريه','1658322558683-2524c9b62d04'],
+  ['مكياج سهرة','1631549424057-403e75d68e2f'],
+  ['أظافر جل','1604902396830-aca29e19b067'],
+  ['بروتين وفرد','1711274093746-b588a17d2716'],
+  ['تنظيف بشرة','1761718210089-ba3bb5ccb54f']
+];
+const g = $('gal');
+g.innerHTML = gal.map(x => `
+  <figure class="group relative m-0 w-[78%] shrink-0 snap-start overflow-hidden rounded-[1.75rem] border border-white/10 sm:w-[46%] lg:w-[31.5%]">
+    <img src="${IMG(x[1])}" alt="${esc(x[0])}" loading="lazy" class="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-110">
+    <div class="absolute inset-0 bg-gradient-to-t from-ink-950/90 via-transparent to-transparent opacity-80 transition group-hover:opacity-100"></div>
+    <figcaption class="absolute bottom-5 right-5 flex items-center gap-2 text-lg font-extrabold text-white"><span class="h-2 w-2 rounded-full bg-rose-400"></span>${esc(x[0])}</figcaption>
+  </figure>`).join('');
+const step = d => { const it = g.firstElementChild; if (!it) return; g.scrollBy({ left: d * (it.offsetWidth + 20), behavior: 'smooth' }); };
+$('nx').onclick = () => step(-1);
+$('pv').onclick = () => step(1);
+g.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+
+const sv = $('sv'), hr = $('hr'), dy = $('dy');
+sv.innerHTML = svc.flatMap(x => x.i.map(i => `<option>${esc(i[0])}</option>`)).join('');
+let h = '';
+for (let k = 10; k < 21; k++) for (const m of ['00','30']) { const hh = k > 12 ? k - 12 : k, p = k < 12 ? 'صباحاً' : (k < 17 ? 'ظهراً' : 'مساءً'); h += `<option value="${k}:${m}">${hh}:${m} ${p}</option>`; }
+hr.innerHTML = h;
+const iso = x => `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`;
+const now = new Date(); dy.min = iso(now);
+const t = new Date(now); t.setDate(now.getDate() + 1); if (t.getDay() === 5) t.setDate(t.getDate() + 1); dy.value = iso(t);
+const days = ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+
+$('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const nm = $('nm').value.trim(), ph = $('ph').value.replace(/[\s-]/g, ''), er = $('er');
+  er.textContent = '';
+  if (nm.length < 2) { er.textContent = 'اكتبي الاسم من فضلك'; return; }
+  if (!/^(\+?963|0)?9\d{8}$/.test(ph)) { er.textContent = 'رقم الهاتف غير صحيح، مثال: 0933123456'; return; }
+  if (!dy.value) { er.textContent = 'اختاري اليوم'; return; }
+  const [y, mo, d] = dy.value.split('-').map(Number), day = new Date(y, mo - 1, d);
+  if (day.getDay() === 5) { er.textContent = 'الصالون عطلة يوم الجمعة، اختاري يوماً آخر'; return; }
+  const hs = hr.options[hr.selectedIndex].text, ds = `${days[day.getDay()]} ${d}/${mo}`;
+  $('oN').textContent = nm; $('oS').textContent = sv.value; $('oD').textContent = ds; $('oH').textContent = hs;
+  $('tkT').textContent = 'تم تسجيل طلبك';
+  $('oM').textContent = 'آخر خطوة: أرسلي التأكيد للصالون على واتساب.';
+  const msg = `مرحباً ليانا بيوتي، بدي احجز موعد:\nالاسم: ${nm}\nالخدمة: ${sv.value}\nاليوم: ${ds}\nالساعة: ${hs}\nرقمي: ${ph}`;
+  const wa = $('wa');
+  wa.href = `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`; wa.target = '_blank'; wa.rel = 'noopener';
+  wa.classList.remove('hidden'); wa.classList.add('flex');
+  const tk = $('ticket'); tk.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.03)' }, { transform: 'scale(1)' }], { duration: 500 });
+  if (matchMedia('(max-width:1023px)').matches) tk.scrollIntoView({ behavior: 'smooth', block: 'center' });
 });
 
-const hrsEl=$('hrs'),today=now.getDay(),order=[6,0,1,2,3,4,5];
-hrsEl.innerHTML=order.map(k=>`<tr class="${k===today?'now':''} ${k===OFF?'off':''}"><td>${days[k]}${k===today?' (اليوم)':''}</td><td>${k===OFF?'عطلة':'10 صباحاً - 9 مساءً'}</td></tr>`).join('');
+const today = now.getDay(), order = [6,0,1,2,3,4,5];
+$('hrs').innerHTML = order.map(k => `<tr class="border-b border-white/5 last:border-0 ${k === today ? 'bg-rose-500/10' : ''}"><td class="px-5 py-3.5 ${k === today ? 'font-bold text-rose-300' : 'text-silver-300'}">${days[k]}${k === today ? ' (اليوم)' : ''}</td><td class="px-5 py-3.5 text-left font-bold ${k === 5 ? 'text-silver-400' : 'text-gold-300'}">${k === 5 ? 'عطلة' : '10 صباحاً - 9 مساءً'}</td></tr>`).join('');
 
-const gal=[["تسريحة سهرة","#6b4a3a",V,"#b07a4e"],["صبغة أومبريه","#5a4234",K,G],["مكياج سهرة","#8a6a5a",V,R],["أظافر جل","#c9a99a",K,R],["بروتين وفرد","#4a3a30",V,"#7a4a2a"],["تنظيف بشرة","#b48a78",K,"#ffd1e6"]];
-const face=(i,c,bg,ac,after)=>{
- let s=`<rect width="400" height="500" fill="${after?bg:'#5b5266'}"/>`;
- const sk=after?'#f3d3c0':'#cdb4a6';
- if(i===3){for(let k=0;k<4;k++){const x=80+k*64,y=170-(k%2)*30;s+=`<rect x="${x}" y="${y}" width="48" height="280" rx="24" fill="${sk}"/><rect x="${x+7}" y="${y+7}" width="34" height="50" rx="17" fill="${after?ac:'#e6d6cf'}"/>`;if(after)s+=`<rect x="${x+13}" y="${y+13}" width="8" height="22" rx="4" fill="#fff" opacity=".6"/>`}return s}
- const hair=after?(i===1?ac:c):'#6a5a52';
- s+=`<path d="M100 250q-20-180 100-180t100 180q20 160-10 250H110q-30-90-10-250Z" fill="${hair}"/>`;
- if(after&&i===4)s+=`<path d="M120 140q80-50 160 0" stroke="#fff" stroke-width="5" fill="none" opacity=".45"/>`;
- if(!after&&(i===0||i===4))s+=`<path d="M100 200l-30-20M300 200l30-20M110 300l-40 10M290 300l40 10" stroke="#6a5a52" stroke-width="8" stroke-linecap="round"/>`;
- s+=`<ellipse cx="200" cy="250" rx="72" ry="92" fill="${sk}"/>`;
- s+=`<path d="M160 235q14-10 28 0M212 235q14-10 28 0" stroke="#2a1a20" stroke-width="5" fill="none" stroke-linecap="round"/>`;
- if(after&&i===2)s+=`<path d="M152 228q18-22 40-6M208 222q22-16 40 6" fill="${ac}" opacity=".7"/>`;
- s+=`<path d="M180 305q20 ${after?14:4} 40 0" stroke="${after&&i===2?ac:'#9a5a5a'}" stroke-width="${after&&i===2?8:5}" fill="none" stroke-linecap="round"/>`;
- if(after&&i===0)for(let k=0;k<7;k++)s+=`<circle cx="${140+k*20}" cy="${96+Math.abs(3-k)*8}" r="7" fill="#fff"/>`;
- if(after&&i===5)s+=`<circle cx="160" cy="280" r="14" fill="${ac}" opacity=".5"/><circle cx="240" cy="280" r="14" fill="${ac}" opacity=".5"/><path d="M300 120l6 12 12 6-12 6-6 12-6-12-12-6 12-6Z" fill="#fff"/>`;
- if(!after&&i===5)for(let k=0;k<8;k++)s+=`<circle cx="${165+(k*37)%75}" cy="${230+(k*23)%70}" r="3" fill="#8a5a4a"/>`;
- return s};
-const g=$('gal');
-g.innerHTML=gal.map((x,i)=>`<figure class="ba"><div class="fr"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${face(i,x[1],x[2],x[3],0)}</svg><svg class="af" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${face(i,x[1],x[2],x[3],1)}</svg><span class="tag t1">قبل</span><span class="tag t2">بعد</span></div><input type="range" min="0" max="100" value="50" aria-label="مقارنة قبل وبعد: ${x[0]}"><figcaption>${x[0]}</figcaption></figure>`).join('');
-g.querySelectorAll('.ba').forEach(f=>{const r=f.querySelector('input'),a=f.querySelector('.af');r.addEventListener('input',()=>{a.style.clipPath=`inset(0 0 0 ${100-r.value}%)`})});
-const step=d=>{const w=g.querySelector('.ba').offsetWidth+20;g.scrollBy({left:d*w,behavior:'smooth'})};
-$('nx').onclick=()=>step(-1);$('pv').onclick=()=>step(1);
+const menuBtn = $('menuBtn'), mm = $('mobileMenu');
+menuBtn.onclick = () => { const open = mm.classList.toggle('hidden') === false; menuBtn.setAttribute('aria-expanded', open); };
+mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.add('hidden'); menuBtn.setAttribute('aria-expanded', 'false'); }));
+const navInner = $('navInner');
+const onScroll = () => navInner.classList.toggle('shadow-card', scrollY > 20);
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-const NS='http://www.w3.org/2000/svg';
-const st=$('stars');for(let k=0;k<46;k++){const c=document.createElementNS(NS,'circle');c.setAttribute('cx',(k*263)%1200);c.setAttribute('cy',8+(k*97)%120);c.setAttribute('r',k%5===0?2.2:1.2);c.setAttribute('fill',k%2?'#ffe3a3':'#d8d0e3');if(k%3===0){c.setAttribute('class','tw');c.style.animationDelay=(k%7)*.4+'s'}st.appendChild(c)}
-const lf=$('leaves');[[60,30,-30],[110,70,20],[150,140,-20],[165,220,30],[1130,30,30],[1080,80,-25],[1055,150,15],[1050,240,-30]].forEach(p=>{const e=document.createElementNS(NS,'ellipse');e.setAttribute('rx','16');e.setAttribute('ry','7');e.setAttribute('fill','#c79bd8');e.setAttribute('transform',`translate(${p[0]} ${p[1]}) rotate(${p[2]})`);lf.appendChild(e)});
-const fw=$('flowers');[[40,20,1.1],[95,55,.9],[135,105,1],[160,180,1.2],[150,270,.9],[1160,20,1],[1110,60,.9],[1070,120,1.1],[1048,200,1],[1055,290,.85]].forEach(p=>{const u=document.createElementNS(NS,'use');u.setAttribute('href','#fl');u.setAttribute('transform',`translate(${p[0]} ${p[1]}) scale(${p[2]})`);fw.appendChild(u)});
+document.addEventListener('pointerdown', e => {
+  const b = e.target.closest('.btn-main'); if (!b) return;
+  const r = b.getBoundingClientRect(), dd = Math.max(r.width, r.height), s = document.createElement('span');
+  s.className = 'rip'; s.style.width = s.style.height = dd + 'px';
+  s.style.left = (e.clientX - r.left - dd / 2) + 'px'; s.style.top = (e.clientY - r.top - dd / 2) + 'px';
+  b.appendChild(s); setTimeout(() => s.remove(), 700);
+});
 
-document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn');if(!b)return;const r=b.getBoundingClientRect(),d=Math.max(r.width,r.height),s=document.createElement('span');s.className='rip';s.style.width=s.style.height=d+'px';s.style.left=(e.clientX-r.left-d/2)+'px';s.style.top=(e.clientY-r.top-d/2)+'px';b.appendChild(s);setTimeout(()=>s.remove(),700)});
+const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('on'); io.unobserve(en.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+if (window.lucide) lucide.createIcons();
 }
 </script>
 </body>
