@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صالون نموذج - كورال وشمسي</title>
+<link href="https://fonts.googleapis.com/css2?family=Harmattan:wght@400;700&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#ff6f61;--peach:#ffd9b3;--deep:#3a1f1a;--sand:#fff6ec;--sun:#ffb347}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--deep);font:500 17px/1.9 Tajawal,Tahoma,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Harmattan,serif;margin:0;font-weight:700;line-height:1.1}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:auto;padding:0 24px}
+.demo{background:var(--sun);color:var(--deep);text-align:center;font-weight:800;font-size:14px;padding:8px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;max-width:1100px;margin:auto}
+.logo{font:700 28px Harmattan,serif;color:var(--coral)}
+nav a{margin-inline-start:22px;font-weight:800;font-size:15px}
+nav a:hover{color:var(--coral)}
+.hero{position:relative;background:var(--coral);color:#fff;clip-path:polygon(0 0,100% 0,100% 84%,0 100%);padding:80px 0 150px}
+.hero h1{font-size:clamp(70px,11vw,150px);letter-spacing:-2px}
+.hero .sub{font-size:22px;max-width:28em;margin-top:16px;opacity:.95}
+.pill{display:inline-block;margin-top:34px;background:var(--deep);color:#fff;padding:16px 36px;border-radius:999px;font-weight:800;transition:.3s}
+.pill:hover{transform:scale(1.04)}
+.sun{position:absolute;left:8%;top:60px;width:180px;height:180px;border-radius:50%;background:var(--sun);opacity:.9}
+.k{display:inline-block;background:var(--peach);padding:6px 16px;border-radius:999px;font-weight:800;font-size:14px}
+section{padding:90px 0}
+h2{font-size:clamp(46px,6vw,76px);margin:16px 0 30px}
+.list{border-top:3px solid var(--deep)}
+.row{display:grid;grid-template-columns:90px 1fr auto;gap:20px;align-items:center;padding:26px 0;border-bottom:1px solid #e8cdb5}
+.row .n{font:700 40px Harmattan,serif;color:var(--coral)}
+.row h3{font-size:34px}
+.row p{color:#7a5a4f;margin:0}
+.row .pr{font:700 26px Harmattan,serif}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tiles div{height:280px;border-radius:30px}
+.tiles div:nth-child(1){background:var(--peach)}
+.tiles div:nth-child(2){background:var(--sun)}
+.tiles div:nth-child(3){background:var(--coral)}
+.contact{background:var(--deep);color:var(--sand);border-radius:40px;padding:60px}
+.contact h2{color:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{display:grid;gap:12px;background:#fff;color:var(--deep);border-radius:26px;padding:28px}
+input,select{font:inherit;padding:13px 16px;border:2px solid var(--peach);border-radius:14px;background:var(--sand)}
+input:focus,select:focus{outline:none;border-color:var(--coral)}
+button{background:var(--coral);color:#fff;border:0;padding:16px;border-radius:14px;font:800 17px Tajawal,sans-serif;cursor:pointer}
+.msg{color:var(--coral);font-weight:800;min-height:24px}
+footer{text-align:center;padding:30px;font-size:14px;color:#8a6a5f}
+@media(max-width:840px){.tiles,.row2{grid-template-columns:1fr}.row{grid-template-columns:60px 1fr}.row .pr{grid-column:2}nav{display:none}.contact{padding:30px}}
+</style>
+</head>
+<body>
+<div class="demo">نموذج تجريبي ببيانات افتراضية، والاسم والأرقام ليست حقيقية</div>
+<header>
+  <div class="logo">صالون نموذج</div>
+  <nav><a href="#services">الخدمات</a><a href="#gallery">أعمالنا</a><a href="#book">احجزي</a><a href="#contact">اتصل بنا</a></nav>
+</header>
+
+<div class="hero">
+  <div class="sun"></div>
+  <div class="wrap">
+    <span class="k" style="background:#fff;color:var(--coral)">صالون تجميل نسائي</span>
+    <h1>اشرقي</h1>
+    <p class="sub">إطلالة مشرقة تبدأ من أول جلسة، بخبرة وألوان تشبه شمس الصباح.</p>
+    <a class="pill" href="#book">احجزي موعدكِ</a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="k">الخدمات</span>
+    <h2>ماذا نقدم</h2>
+    <div class="list">
+      <div class="row"><span class="n">01</span><div><h3>قص وتصفيف</h3><p>قص عصري يناسب ملامحكِ.</p></div><span class="pr">40,000 ل.س</span></div>
+      <div class="row"><span class="n">02</span><div><h3>صبغة وتلوين</h3><p>ألوان مشرقة وعناية كاملة.</p></div><span class="pr">120,000 ل.س</span></div>
+      <div class="row"><span class="n">03</span><div><h3>عناية بالبشرة</h3><p>تنظيف وترطيب يعيد الإشراقة.</p></div><span class="pr">75,000 ل.س</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" style="padding-top:0">
+  <div class="wrap">
+    <span class="k">أعمالنا</span>
+    <h2>ألوان من شغلنا</h2>
+    <div class="tiles"><div></div><div></div><div></div></div>
+  </div>
+</section>
+
+<section id="book" style="padding-top:0">
+  <div class="wrap row2">
+    <div>
+      <span class="k">احجزي موعدكِ</span>
+      <h2 style="font-size:58px">أهلاً بكِ</h2>
+      <p>أدخلي بياناتكِ وسنؤكد الموعد عبر الهاتف.</p>
+    </div>
+    <form id="f">
+      <input name="name" placeholder="الاسم الكامل" required>
+      <input name="phone" placeholder="09xxxxxxxx" required>
+      <select name="service" required><option value="">اختاري الخدمة</option><option>قص وتصفيف</option><option>صبغة وتلوين</option><option>عناية بالبشرة</option></select>
+      <input name="day" placeholder="اليوم المطلوب" required>
+      <input name="time" type="time" required>
+      <button type="submit">تأكيد الحجز</button>
+      <div class="msg" id="m"></div>
+    </form>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <span class="k" style="background:var(--peach);color:var(--deep)">اتصل بنا</span>
+      <h2>نحن نشرق كل يوم</h2>
+      <p>هاتف: <span dir="ltr">011 000 0000</span> · دمشق، المزة (مثال) · يومياً 10 صباحاً حتى 9 مساءً ما عدا الجمعة</p>
+    </div>
+  </div>
+</section>
+
+<footer>© صالون نموذج. جميع الحقوق محفوظة</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const d = new FormData(e.target), m = document.getElementById('m');
+  const phone = (d.get('phone') || '').replace(/\s|-/g, '');
+  if (!/^09\d{8}$/.test(phone)) { m.textContent = 'أدخلي رقماً سورياً يبدأ بـ 09.'; return; }
+  m.textContent = 'شكراً ' + d.get('name') + '، تم استلام طلبكِ.';
+  e.target.reset();
+});
+</script>
+</body>
+</html>

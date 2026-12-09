@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صالون نموذج - زيتي ونعناعي</title>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--olive:#3d4b2f;--olive2:#55683f;--sage:#a9b89a;--mint:#dfeadb;--cream:#f4f1ea;--ink:#222b1b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.9 Almarai,Tahoma,sans-serif;overflow-x:hidden}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.3}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:auto;padding:0 24px}
+.demo{background:var(--sage);color:var(--ink);text-align:center;font-weight:800;font-size:14px;padding:8px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-weight:800;font-size:22px;color:var(--olive)}
+nav a{margin-inline-start:22px;font-weight:700;font-size:15px;color:var(--olive2)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;padding:60px 0 90px}
+.hero h1{font-size:clamp(44px,6vw,76px);color:var(--olive)}
+.hero p{color:#4d5a3f;margin:20px 0 30px;max-width:30em;font-size:19px}
+.btn{display:inline-block;background:var(--olive);color:#fff;padding:16px 34px;border-radius:14px;font-weight:800;transition:.3s}
+.btn:hover{background:var(--olive2);transform:translateY(-2px)}
+.blob{width:100%;max-width:440px;margin:auto;display:block}
+.band{background:var(--olive);color:#fff;padding:60px 0}
+.band p{font-size:20px;max-width:36em}
+section{padding:90px 0}
+.tag{display:inline-block;background:var(--mint);color:var(--olive);padding:6px 16px;border-radius:999px;font-weight:800;font-size:14px}
+h2{font-size:44px;margin:16px 0 26px;color:var(--olive)}
+.row{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.item{flex:0 0 300px;scroll-snap-align:start;background:#fff;border-radius:22px;padding:30px;box-shadow:0 14px 30px -22px rgba(61,75,47,.6)}
+.item h3{color:var(--olive);font-size:24px}
+.item p{color:#5b6a4d;margin:8px 0 14px}
+.item b{color:var(--olive2)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gal div{height:200px;border-radius:20px;background:var(--mint);display:grid;place-items:center}
+.gal svg{width:60%}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;border-radius:26px;padding:34px;display:grid;gap:14px}
+input,select{font:inherit;padding:14px 16px;border:1px solid #d6dccb;border-radius:12px;background:var(--cream)}
+button{background:var(--olive);color:#fff;border:0;padding:16px;border-radius:12px;font:800 17px Almarai,sans-serif;cursor:pointer}
+.msg{color:var(--olive2);font-weight:700;min-height:24px}
+footer{background:var(--olive);color:var(--mint);text-align:center;padding:36px;font-size:14px}
+@media(max-width:840px){.hero,.book{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}nav{display:none}}
+</style>
+</head>
+<body>
+<div class="demo">نموذج تجريبي ببيانات افتراضية، والاسم والأرقام ليست حقيقية</div>
+<div class="wrap">
+  <header>
+    <div class="logo">صالون نموذج</div>
+    <nav><a href="#about">من نحن</a><a href="#services">الخدمات</a><a href="#gallery">أعمالنا</a><a href="#book">احجزي</a></nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <span class="tag">صالون تجميل نسائي</span>
+      <h1>طبيعتكِ تستحق أفضل ما فيها</h1>
+      <p>خدمات تجميل بمنتجات لطيفة وأيدٍ خبيرة، في أجواء هادئة تشبه الطبيعة.</p>
+      <a class="btn" href="#book">احجزي موعدكِ</a>
+    </div>
+    <svg class="blob" viewBox="0 0 400 400" aria-hidden="true">
+      <path d="M200 30 C300 40 370 120 360 210 C350 300 280 370 190 360 C100 350 40 280 45 190 C50 100 110 25 200 30Z" fill="#a9b89a"/>
+      <path d="M200 90 C250 120 260 180 230 230 C200 280 150 270 150 220 C150 170 170 70 200 90Z" fill="#3d4b2f"/>
+      <circle cx="270" cy="150" r="22" fill="#dfeadb"/>
+    </svg>
+  </div>
+</div>
+
+<div class="band"><div class="wrap"><p>نؤمن أن العناية الطبيعية تبدأ بالاستماع إليكِ، ثم نختار ما يناسب بشرتكِ وشعركِ بلطف.</p></div></div>
+
+<section id="about">
+  <div class="wrap">
+    <span class="tag">من نحن</span>
+    <h2>نهتم بالتفاصيل الصغيرة</h2>
+    <p style="color:#5b6a4d;max-width:40em">فريقنا من الخبيرات يعمل بمنتجات طبيعية معقّمة، وكل جلسة تُنفّذ بوقتها دون استعجال.</p>
+  </div>
+</section>
+
+<section id="services" style="padding-top:0">
+  <div class="wrap">
+    <span class="tag">الخدمات</span>
+    <h2>اختاري ما يناسبكِ</h2>
+    <div class="row">
+      <div class="item"><h3>قص وتصفيف</h3><p>قص مريح وتصفيف خفيف يناسب يومكِ.</p><b>40,000 ل.س</b></div>
+      <div class="item"><h3>صبغة طبيعية</h3><p>ألوان لطيفة بمكونات مرطبة.</p><b>120,000 ل.س</b></div>
+      <div class="item"><h3>عناية بالبشرة</h3><p>تنظيف وترطيب بمنتجات طبيعية.</p><b>75,000 ل.س</b></div>
+      <div class="item"><h3>علاج الشعر</h3><p>ترميم عميق للشعر الجاف والمتضرر.</p><b>90,000 ل.س</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" style="padding-top:0">
+  <div class="wrap">
+    <span class="tag">أعمالنا</span>
+    <h2 style="margin-bottom:24px">لمسات من الطبيعة</h2>
+    <div class="gal">
+      <div><svg viewBox="0 0 100 100"><path d="M50 10 C80 30 80 70 50 90 C20 70 20 30 50 10Z" fill="#3d4b2f"/></svg></div>
+      <div><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="36" fill="#55683f"/></svg></div>
+      <div><svg viewBox="0 0 100 100"><path d="M20 80 Q50 10 80 80" stroke="#3d4b2f" stroke-width="8" fill="none"/></svg></div>
+      <div><svg viewBox="0 0 100 100"><rect x="22" y="22" width="56" height="56" rx="28" fill="#a9b89a"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" style="padding-top:0">
+  <div class="wrap book">
+    <div>
+      <span class="tag">احجزي موعدكِ</span>
+      <h2>نسعد بزيارتكِ</h2>
+      <p style="color:#5b6a4d">أرسلي بياناتكِ وسنؤكد الموعد عبر الهاتف خلال ساعات.</p>
+    </div>
+    <form id="f">
+      <input name="name" placeholder="الاسم الكامل" required>
+      <input name="phone" placeholder="09xxxxxxxx" required>
+      <select name="service" required><option value="">اختاري الخدمة</option><option>قص وتصفيف</option><option>صبغة طبيعية</option><option>عناية بالبشرة</option><option>علاج الشعر</option></select>
+      <input name="day" placeholder="اليوم المطلوب" required>
+      <input name="time" type="time" required>
+      <button type="submit">تأكيد الحجز</button>
+      <div class="msg" id="m"></div>
+    </form>
+  </div>
+</section>
+
+<footer>هاتف: <span dir="ltr">011 000 0000</span> · دمشق، المزة (مثال) · يومياً 10 صباحاً حتى 9 مساءً ما عدا الجمعة<br>© صالون نموذج</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const d = new FormData(e.target), m = document.getElementById('m');
+  const phone = (d.get('phone') || '').replace(/\s|-/g, '');
+  if (!/^09\d{8}$/.test(phone)) { m.textContent = 'أدخلي رقماً سورياً يبدأ بـ 09.'; return; }
+  m.textContent = 'شكراً ' + d.get('name') + '، تم استلام طلبكِ.';
+  e.target.reset();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صالون نموذج - ذهبي وأسود</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0c0c;--card:#161616;--gold:#c9a227;--gold2:#e8cf7a;--cream:#f7f1e3;--muted:#a79f8c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--cream);font:500 17px/1.9 Tajawal,Tahoma,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Amiri,serif;font-weight:700;margin:0;line-height:1.2}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:auto;padding:0 24px}
+.demo{background:var(--gold);color:var(--bg);text-align:center;font-weight:800;font-size:14px;padding:8px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid #222}
+.logo{font:700 26px Amiri,serif;color:var(--gold2)}
+nav a{margin-inline-start:24px;color:var(--muted);font-weight:700;font-size:15px}
+nav a:hover{color:var(--gold2)}
+.hero{min-height:88vh;display:grid;place-items:center;text-align:center;position:relative;background:radial-gradient(circle at 50% 30%,rgba(201,162,39,.22),transparent 55%)}
+.hero .k{color:var(--gold);letter-spacing:2px;font-weight:800;font-size:14px}
+.hero h1{font-size:clamp(56px,8vw,104px);margin:18px 0;background:linear-gradient(120deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:32em;margin:auto}
+.btn{display:inline-block;margin-top:30px;border:1px solid var(--gold);color:var(--gold2);padding:15px 36px;font-weight:800;transition:.3s}
+.btn:hover{background:var(--gold);color:var(--bg)}
+section{padding:90px 0;border-top:1px solid #1d1d1d}
+.label{color:var(--gold);font-weight:800;font-size:14px;letter-spacing:2px}
+h2{font-size:52px;margin:12px 0 30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid #242424;padding:34px 28px;transition:.3s}
+.card:hover{border-color:var(--gold);transform:translateY(-6px)}
+.card h3{color:var(--gold2);font-size:28px}
+.card .p{margin-top:16px;color:var(--gold);font-weight:800}
+.card p{color:var(--muted)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gal div{height:240px;background:linear-gradient(135deg,#1e1a10,#2d2412)}
+.gal svg{width:100%;height:100%}
+form{display:grid;gap:14px;max-width:560px}
+input,select{font:inherit;background:var(--card);border:1px solid #2a2a2a;color:var(--cream);padding:14px 16px}
+input:focus,select:focus{outline:none;border-color:var(--gold)}
+button{background:var(--gold);color:var(--bg);border:0;padding:16px;font:800 17px Tajawal,sans-serif;cursor:pointer}
+.msg{color:var(--gold2);font-weight:700;min-height:24px}
+footer{padding:40px 0;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid #1d1d1d}
+@media(max-width:800px){.grid,.gal{grid-template-columns:1fr}nav{display:none}h2{font-size:40px}}
+</style>
+</head>
+<body>
+<div class="demo">نموذج تجريبي ببيانات افتراضية، والاسم والأرقام ليست حقيقية</div>
+<div class="wrap">
+  <header>
+    <div class="logo">صالون نموذج</div>
+    <nav><a href="#about">من نحن</a><a href="#services">الخدمات</a><a href="#gallery">أعمالنا</a><a href="#book">احجزي</a><a href="#contact">اتصل بنا</a></nav>
+  </header>
+</div>
+
+<section class="hero" style="border:0">
+  <div class="wrap">
+    <div class="k">صالون تجميل نسائي</div>
+    <h1>لمسة ذهب</h1>
+    <p>نحوّل كل زيارة إلى تجربة فاخرة، بخبرة تعرف قيمة التفاصيل.</p>
+    <a class="btn" href="#book">احجزي موعدكِ</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="label">من نحن</div>
+    <h2>فخامة هادئة وخدمة دقيقة</h2>
+    <p style="color:var(--muted);max-width:40em">فريق من الخبيرات يبدأ كل جلسة بالاستماع، ثم يقترح ما يناسبكِ بأسلوب أنيق وأجواء مريحة.</p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="label">الخدمات</div>
+    <h2>قائمة الخدمات</h2>
+    <div class="grid">
+      <div class="card"><h3>قص وتصفيف</h3><p>قص عصري وتصفيف يناسب ملامحكِ.</p><div class="p">40,000 ل.س</div></div>
+      <div class="card"><h3>صبغة وتلوين</h3><p>ألوان ثابتة وعناية كاملة قبل وبعد.</p><div class="p">120,000 ل.س</div></div>
+      <div class="card"><h3>عناية بالبشرة</h3><p>تنظيف وترطيب يعيد النضارة.</p><div class="p">75,000 ل.س</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="label">أعمالنا</div>
+    <h2>لمحة من النتائج</h2>
+    <div class="gal">
+      <div><svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="90" fill="none" stroke="#c9a227" stroke-width="2"/><circle cx="150" cy="150" r="30" fill="#c9a227"/></svg></div>
+      <div><svg viewBox="0 0 300 300"><path d="M40 260 L150 40 L260 260Z" fill="none" stroke="#e8cf7a" stroke-width="2"/></svg></div>
+      <div><svg viewBox="0 0 300 300"><rect x="70" y="70" width="160" height="160" fill="none" stroke="#c9a227" stroke-width="2" transform="rotate(45 150 150)"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <div class="label">احجزي موعدكِ</div>
+    <h2>نحن بانتظاركِ</h2>
+    <form id="f">
+      <input name="name" placeholder="الاسم الكامل" required>
+      <input name="phone" placeholder="09xxxxxxxx" required>
+      <select name="service" required><option value="">اختاري الخدمة</option><option>قص وتصفيف</option><option>صبغة وتلوين</option><option>عناية بالبشرة</option></select>
+      <input name="day" placeholder="اليوم المطلوب" required>
+      <input name="time" type="time" required>
+      <button type="submit">تأكيد الحجز</button>
+      <div class="msg" id="m"></div>
+    </form>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="label">اتصل بنا</div>
+    <h2>الزيارة والتواصل</h2>
+    <p style="color:var(--muted)">هاتف: <span dir="ltr">011 000 0000</span> · يومياً 10 صباحاً حتى 9 مساءً ما عدا الجمعة · دمشق، المزة (مثال)</p>
+  </div>
+</section>
+
+<footer>© صالون نموذج. جميع الحقوق محفوظة</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const d = new FormData(e.target), m = document.getElementById('m');
+  const phone = (d.get('phone') || '').replace(/\s|-/g, '');
+  if (!/^09\d{8}$/.test(phone)) { m.textContent = 'أدخلي رقماً سورياً يبدأ بـ 09.'; return; }
+  m.textContent = 'شكراً ' + d.get('name') + '، تم استلام طلبكِ.';
+  e.target.reset();
+});
+</script>
+</body>
+</html>

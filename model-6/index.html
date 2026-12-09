@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صالون نموذج - أزرق ملكي</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1b2a4a;--navy2:#24375f;--silver:#c0c6d1;--white:#ffffff;--soft:#f3f5f9;--accent:#8fb3ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--soft);color:var(--navy);font:400 17px/1.9 Cairo,Tahoma,sans-serif;overflow-x:hidden}
+h1,h2,h3{margin:0;font-weight:900;line-height:1.3}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+.demo{background:var(--silver);color:var(--navy);text-align:center;font-weight:700;font-size:14px;padding:8px}
+header{background:var(--navy);color:var(--white)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:20px 24px}
+.logo{font-weight:900;font-size:22px}
+nav a{margin-inline-start:22px;font-weight:700;font-size:15px;color:var(--silver)}
+nav a:hover{color:var(--white)}
+.hero{background:linear-gradient(160deg,var(--navy),var(--navy2));color:var(--white);padding:90px 0 120px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:-120px;bottom:-160px;width:420px;height:420px;border:1px solid rgba(192,198,209,.35);border-radius:50%}
+.hero::before{content:"";position:absolute;left:-40px;bottom:-100px;width:260px;height:260px;border:1px solid rgba(192,198,209,.25);border-radius:50%}
+.hero h1{font-size:clamp(46px,6vw,80px);max-width:12em}
+.hero p{color:var(--silver);max-width:34em;margin:20px 0 34px;font-size:19px}
+.btn{display:inline-block;background:var(--white);color:var(--navy);padding:16px 36px;border-radius:999px;font-weight:900}
+.btn.o{border:1px solid var(--silver);color:var(--white);margin-inline-start:12px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:-60px;position:relative;z-index:2}
+.stats div{background:var(--white);border-radius:20px;padding:26px;text-align:center;box-shadow:0 20px 40px -28px rgba(27,42,74,.5)}
+.stats b{display:block;font-size:34px;color:var(--navy)}
+.stats span{color:#5d6b85;font-weight:700;font-size:14px}
+section{padding:90px 0}
+.k{color:var(--navy2);font-weight:900;font-size:14px;letter-spacing:1px}
+h2{font-size:42px;margin:12px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.box{background:var(--white);border:1px solid #dde2ec;border-radius:20px;padding:30px}
+.box h3{font-size:24px;color:var(--navy)}
+.box p{color:#5d6b85;margin:8px 0 14px}
+.box b{color:var(--navy2)}
+.photos{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px}
+.photos div{height:230px;border-radius:18px;background:linear-gradient(135deg,var(--navy2),var(--navy))}
+.photos div:nth-child(2){background:linear-gradient(135deg,#8c9bb5,#c0c6d1)}
+.photos div:nth-child(3){background:linear-gradient(135deg,#dfe4ee,#c0c6d1)}
+.book{background:var(--navy);color:var(--white)}
+.book .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.book h2{color:var(--white)}
+.book p{color:var(--silver)}
+form{background:var(--white);border-radius:24px;padding:30px;display:grid;gap:12px;color:var(--navy)}
+input,select{font:inherit;padding:13px 16px;border:1px solid #d3d9e5;border-radius:12px;background:var(--soft)}
+button{background:var(--navy);color:var(--white);border:0;padding:15px;border-radius:12px;font:900 17px Cairo,sans-serif;cursor:pointer}
+.msg{color:var(--navy2);font-weight:700;min-height:24px}
+footer{background:#111c33;color:var(--silver);text-align:center;padding:34px;font-size:14px}
+@media(max-width:840px){.grid,.stats,.book .wrap{grid-template-columns:1fr}.photos{grid-template-columns:1fr}nav{display:none}}
+</style>
+</head>
+<body>
+<div class="demo">نموذج تجريبي ببيانات افتراضية، والاسم والأرقام ليست حقيقية</div>
+<header>
+  <div class="wrap">
+    <div class="logo">صالون نموذج</div>
+    <nav><a href="#about">من نحن</a><a href="#services">الخدمات</a><a href="#gallery">أعمالنا</a><a href="#book">احجزي</a></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="k">صالون تجميل نسائي</div>
+    <h1>أناقة واضحة، ونتيجة تُرى</h1>
+    <p>خبيرات معتمدات، ومعايير تعقيم واضحة، وحجز سهل في دقيقة.</p>
+    <a class="btn" href="#book">احجزي موعدكِ</a><a class="btn o" href="#services">الخدمات</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="stats">
+    <div><b>+2500</b><span>زبونة</span></div>
+    <div><b>12</b><span>خبيرة معتمدة</span></div>
+    <div><b>4.9</b><span>متوسط التقييم</span></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="k">من نحن</div>
+    <h2>دقة في كل خطوة</h2>
+    <p style="color:#5d6b85;max-width:40em">نبدأ بالتشخيص، ثم نقترح خطة واضحة بالأسعار قبل أي خدمة، ونعمل بمنتجات معقّمة أمامكِ.</p>
+  </div>
+</section>
+
+<section id="services" style="padding-top:0">
+  <div class="wrap">
+    <div class="k">الخدمات</div>
+    <h2>قائمة الخدمات</h2>
+    <div class="grid">
+      <div class="box"><h3>قص وتصفيف</h3><p>قص دقيق يناسب ملامحكِ.</p><b>40,000 ل.س</b></div>
+      <div class="box"><h3>صبغة وتلوين</h3><p>ألوان ثابتة مع عناية كاملة.</p><b>120,000 ل.س</b></div>
+      <div class="box"><h3>عناية بالبشرة</h3><p>تنظيف وترطيب واحترافية.</p><b>75,000 ل.س</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" style="padding-top:0">
+  <div class="wrap">
+    <div class="k">أعمالنا</div>
+    <h2>من شغلنا</h2>
+    <div class="photos">
+      <div></div><div></div><div></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap">
+    <div>
+      <div class="k" style="color:var(--silver)">احجزي موعدكِ</div>
+      <h2>نحن جاهزون</h2>
+      <p>أدخلي بياناتكِ وسنؤكد موعدكِ عبر الهاتف.</p>
+    </div>
+    <form id="f">
+      <input name="name" placeholder="الاسم الكامل" required>
+      <input name="phone" placeholder="09xxxxxxxx" required>
+      <select name="service" required><option value="">اختاري الخدمة</option><option>قص وتصفيف</option><option>صبغة وتلوين</option><option>عناية بالبشرة</option></select>
+      <input name="day" placeholder="اليوم المطلوب" required>
+      <input name="time" type="time" required>
+      <button type="submit">تأكيد الحجز</button>
+      <div class="msg" id="m"></div>
+    </form>
+  </div>
+</section>
+
+<footer>هاتف: <span dir="ltr">011 000 0000</span> · دمشق، المزة (مثال) · يومياً 10 صباحاً حتى 9 مساءً ما عدا الجمعة<br>© صالون نموذج</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const d = new FormData(e.target), m = document.getElementById('m');
+  const phone = (d.get('phone') || '').replace(/\s|-/g, '');
+  if (!/^09\d{8}$/.test(phone)) { m.textContent = 'أدخلي رقماً سورياً يبدأ بـ 09.'; return; }
+  m.textContent = 'شكراً ' + d.get('name') + '، تم استلام طلبكِ.';
+  e.target.reset();
+});
+</script>
+</body>
+</html>
